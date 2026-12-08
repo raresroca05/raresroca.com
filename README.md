@@ -62,3 +62,5 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 - Text: edit `index.html`.
 - A new CV: replace `rares-roca-cv.pdf` with a file of the same name.
 - Colours: the variables at the top of `styles.css`.
+- After a change to `styles.css` or `main.js`: set the `?v=` on its links in `index.html` and
+  `404.html` to that day's date, so browsers fetch the new file instead of a saved copy.
