@@ -45,7 +45,7 @@
     }
   }
 
-  var sections = ['story', 'work', 'portfolio', 'contact'].map(function (id) {
+  var sections = ['career', 'portfolio', 'work', 'contact'].map(function (id) {
     return document.getElementById(id);
   });
   var navAnchors = links.querySelectorAll('a');

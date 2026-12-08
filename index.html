@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-12-08b">
+  <link rel="stylesheet" href="styles.css?v=2026-12-08c">
   <script>
     (function () {
       document.documentElement.classList.add('js');
@@ -81,9 +81,9 @@
         <span class="brand-name">Rares Roca</span>
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Main">
-        <a href="#story">Story</a>
+        <a href="#career">Career</a>
+        <a href="#portfolio">Products</a>
         <a href="#work">What I do</a>
-        <a href="#portfolio">Portfolio</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav-tools">
@@ -183,142 +183,276 @@
       </div>
     </section>
 
-    <section class="section" id="story">
+    <section class="section" id="career">
       <div class="wrap">
         <header class="section-head">
-          <p class="kicker">My story</p>
+          <p class="kicker">Career</p>
           <h2>From WordPress shops to platforms <em>millions</em> use.</h2>
-          <p class="section-lead">I went to school in Cluj-Napoca and I still live here. I started by building online shops, fell for Ruby, and have spent most of my career in remote product teams across Europe and the US.</p>
+          <p class="section-lead">I went to school in Cluj-Napoca and I still live here. I started by building online shops, fell for Ruby, and have spent most of my career in remote product teams across Europe and the US. Open any job to see what changed while I was there.</p>
         </header>
 
-        <ol class="timeline">
+        <ol class="jobs">
           <li>
-            <span class="t-year">2015</span>
-            <div class="t-body">
-              <h3>First paid work</h3>
-              <p class="t-where">Freelance WordPress developer · Resetar M, then Casa din Piatra</p>
-              <p>WordPress themes and plugins for e-commerce sites. Fast pages, phones first, and clients who notice every detail.</p>
-            </div>
-          </li>
-          <li>
-            <span class="t-year">2018</span>
-            <div class="t-body">
-              <h3>Ruby on Rails, in Cluj</h3>
-              <p class="t-where">Software engineer · Greppy Systems, then Wolfpack Digital</p>
-              <p>Rails backends and APIs for client apps, working side by side with design and mobile teams. This is where Rails became home.</p>
-            </div>
-          </li>
-          <li>
-            <span class="t-year">2019</span>
-            <div class="t-body">
-              <h3>Bigger systems, and going independent</h3>
-              <p class="t-where">Software engineer · 3Pillar Global</p>
-              <p>Backend services and SQL tuning for customer products. The same year I started taking remote work on my own, and started my degree at Babeș-Bolyai University.</p>
-            </div>
-          </li>
-          <li class="t-highlight">
-            <span class="t-year">2020</span>
-            <div class="t-body">
-              <h3>Moving 15 million users to Rails</h3>
-              <p class="t-where">Senior full-stack engineer · THENX &amp; Heria Pro</p>
-              <p>I led the move of a legacy PHP API to Ruby on Rails for a fitness platform with more than 15 million users. I moved the data from MySQL to PostgreSQL and fixed duplicate users and Stripe subscriptions on the way, without breaking anything for paying customers.</p>
-            </div>
+            <details class="job job-now">
+              <summary>
+                <span class="job-year">Now</span>
+                <span class="job-name"><strong>Florio</strong><small>Senior full-stack engineer</small></span>
+                <span class="job-line">One Rails platform behind six apps for rare diseases</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Mar 2026 – now · Digital health, Munich (remote)</p>
+                <dl class="job-story">
+                  <div><dt>What I do</dt><dd>I build features on the shared Rails platform behind Florio's apps for people living with haemophilia, ITP, PNH and other rare conditions, and for their care teams.</dd></div>
+                  <div><dt>What changed</dt><dd>Big features ship as small, reviewed steps, each retested in every app it reaches, because here every detail is someone's health.</dd></div>
+                </dl>
+                <ul class="job-tags" aria-label="Florio apps">
+                  <li>florio HAEMO</li>
+                  <li>florio HAEMO Kids</li>
+                  <li>florio ITP</li>
+                  <li>florio PNH</li>
+                  <li>florio NEPHREE</li>
+                  <li>florio TRICARE</li>
+                </ul>
+                <div class="job-links"><a class="work-link" href="https://florio.com" target="_blank" rel="noopener">florio.com<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
           </li>
           <li>
-            <span class="t-year">2021</span>
-            <div class="t-body">
-              <h3>Commerce at scale</h3>
-              <p class="t-where">Senior full-stack engineer · Mayzing, formerly Moteefe</p>
-              <p>Rails services for a print-on-demand commerce platform. Faster queries, safer releases and better monitoring, so incidents got shorter.</p>
-            </div>
+            <details class="job">
+              <summary>
+                <span class="job-year">2025</span>
+                <span class="job-name"><strong>Intercom</strong><small>Senior full-stack engineer</small></span>
+                <span class="job-line">Features for the platform behind Fin, used by 30,000+ businesses</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jan 2025 – Mar 2026 · Customer service, remote</p>
+                <dl class="job-story">
+                  <div><dt>What I did</dt><dd>Product features end to end in Rails and React, from the API and data model to the screens customers use, for the platform behind Fin, Intercom's AI agent.</dd></div>
+                  <div><dt>What changed</dt><dd>Each feature stayed mine after release, through rollout and monitoring. A large, mature codebase taught me to ship small, ship often and own what I ship.</dd></div>
+                </dl>
+                <div class="job-links"><a class="work-link" href="https://www.intercom.com" target="_blank" rel="noopener">intercom.com<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
           </li>
           <li>
-            <span class="t-year">2022</span>
-            <div class="t-body">
-              <h3>Food delivery, where every second counts</h3>
-              <p class="t-where">Senior full-stack engineer · Deliveroo</p>
-              <p>Backend and frontend work in a high-scale ordering system. Refactored old services, tuned the database and tightened CI so releases stopped being scary.</p>
-            </div>
-          </li>
-          <li class="t-highlight">
-            <span class="t-year">2023</span>
-            <div class="t-body">
-              <h3>Healthcare, and wearing every hat</h3>
-              <p class="t-where">Senior full-stack engineer · Doctolib</p>
-              <p>Rails and React features for a healthcare platform millions of patients rely on. Every two weeks I rotated through product manager, feature architect and tech lead roles.</p>
-            </div>
-          </li>
-          <li class="t-highlight">
-            <span class="t-year">2025</span>
-            <div class="t-body">
-              <h3>Customer service for 30,000+ businesses</h3>
-              <p class="t-where">Senior full-stack engineer · Intercom</p>
-              <p>Product features end to end in Rails and React, for the customer service platform behind Fin, Intercom's AI agent. A large, mature codebase taught me to ship small, ship often and own what I ship.</p>
-            </div>
+            <details class="job">
+              <summary>
+                <span class="job-year">2023</span>
+                <span class="job-name"><strong>Doctolib</strong><small>Senior full-stack engineer</small></span>
+                <span class="job-line">Faster, better-tested code for millions of patients</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jul 2023 – Dec 2024 · Healthcare, online doctor booking in France, Germany and Italy, remote</p>
+                <dl class="job-story">
+                  <div><dt>Before</dt><dd>Busy, mature code paths with slow queries and gaps in their tests.</dd></div>
+                  <div><dt>What I did</dt><dd>Rails and React features with a close eye on data, speed and reliability. I tuned database queries and API endpoints and added the missing tests.</dd></div>
+                  <div><dt>What changed</dt><dd>Every two weeks I also took the product manager, feature architect or tech lead seat, so scoping and trade-offs were mine as well as the code.</dd></div>
+                </dl>
+                <div class="job-links"><a class="work-link" href="https://www.doctolib.fr" target="_blank" rel="noopener">doctolib.fr<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
           </li>
           <li>
-            <span class="t-year">2025</span>
-            <div class="t-body">
-              <h3>AI becomes part of the job</h3>
-              <p class="t-where">Side project · Assista AI</p>
-              <p>In parallel I started building Assista with its founder: an AI ghostwriter that writes posts in your own voice and publishes only once you approve. It changed how I work: today I plan, build and review with Claude Code and my own custom skills, with tests as the final judge.</p>
-            </div>
+            <details class="job">
+              <summary>
+                <span class="job-year">2022</span>
+                <span class="job-name"><strong>Deliveroo</strong><small>Senior full-stack engineer</small></span>
+                <span class="job-line">Releases stopped being scary</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jan 2022 – Jul 2023 · Food delivery across the UK and Europe, remote</p>
+                <dl class="job-story">
+                  <div><dt>Before</dt><dd>Old services and risky releases in a high-volume ordering system.</dd></div>
+                  <div><dt>What I did</dt><dd>Backend and frontend work on the ordering system. I refactored the old services, tuned the database and APIs, and tightened CI.</dd></div>
+                  <div><dt>What changed</dt><dd>Fewer defects reached customers, and shipping became routine.</dd></div>
+                </dl>
+                <div class="job-links"><a class="work-link" href="https://deliveroo.co.uk" target="_blank" rel="noopener">deliveroo.co.uk<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
           </li>
-          <li class="t-now">
-            <span class="t-year">Now</span>
-            <div class="t-body">
-              <h3>Health apps for rare diseases</h3>
-              <p class="t-where">Senior full-stack engineer · Florio · since March 2026</p>
-              <p>Florio makes apps for people living with haemophilia, ITP, PNH and other rare conditions, and for their care teams. I build features on the Rails platform those apps share, in small, careful steps, because here every detail is someone's health.</p>
-            </div>
+          <li>
+            <details class="job">
+              <summary>
+                <span class="job-year">2021</span>
+                <span class="job-name"><strong>Mayzing</strong><small>formerly Moteefe</small></span>
+                <span class="job-line">More orders at once, shorter incidents</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Feb 2021 – Jan 2022 · Senior full-stack engineer · E-commerce, print-on-demand merch sold worldwide with no stock, remote</p>
+                <dl class="job-story">
+                  <div><dt>What I did</dt><dd>I reworked Rails services, schemas and queries for higher load, and added deploy pipelines and monitoring.</dd></div>
+                  <div><dt>What changed</dt><dd>The platform took more at once, releases got safer, and incidents were found and fixed faster.</dd></div>
+                </dl>
+                <div class="job-links"><a class="work-link" href="https://www.mayzing.com" target="_blank" rel="noopener">mayzing.com<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="job">
+              <summary>
+                <span class="job-year">2020</span>
+                <span class="job-name"><strong>THENX <span class="amp">&amp;</span> Heria Pro</strong><small>Senior full-stack engineer</small></span>
+                <span class="job-line">15M+ users moved from PHP to Rails, and paying customers never noticed</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jan 2020 – Jan 2021 · Fitness, Chris Heria's calisthenics training apps on web and mobile, remote</p>
+                <dl class="job-story">
+                  <div><dt>Before</dt><dd>A legacy PHP API on MySQL, with duplicate users and Stripe subscriptions out of step.</dd></div>
+                  <div><dt>What I did</dt><dd>I led the move to Ruby on Rails and PostgreSQL for the web and mobile apps, with new APIs and Sidekiq background jobs.</dd></div>
+                  <div><dt>What changed</dt><dd>One clean API, duplicate users cleaned up, every subscription matching Stripe, and nothing broken for paying customers.</dd></div>
+                </dl>
+                <div class="job-links">
+                  <a class="work-link" href="https://thenx.com" target="_blank" rel="noopener">thenx.com<svg class="i"><use href="#i-arrow"/></svg></a>
+                  <a class="work-link" href="https://heriapro.com" target="_blank" rel="noopener">heriapro.com<svg class="i"><use href="#i-arrow"/></svg></a>
+                </div>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="job">
+              <summary>
+                <span class="job-year">2019</span>
+                <span class="job-name"><strong>3Pillar Global</strong><small>Software engineer, Cluj</small></span>
+                <span class="job-line">Backend services that grew with their clients</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jan 2019 – Jan 2020 · Product engineering for clients around the world</p>
+                <dl class="job-story">
+                  <div><dt>What I did</dt><dd>I built and scaled backend services, tuned SQL, and refactored legacy code.</dd></div>
+                  <div><dt>What changed</dt><dd>Less technical debt, smoother test and deploy runs, and code reviews and mentoring for the team. The same year I started taking remote work on my own, and started my degree at Babeș-Bolyai University.</dd></div>
+                </dl>
+                <div class="job-links"><a class="work-link" href="https://www.3pillarglobal.com" target="_blank" rel="noopener">3pillarglobal.com<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="job">
+              <summary>
+                <span class="job-year">2018</span>
+                <span class="job-name"><strong>Wolfpack Digital</strong><small>after Greppy Systems, Cluj</small></span>
+                <span class="job-line">Where Rails became home</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jan 2018 – Jan 2019 · Software engineer · Agency work, web and mobile apps built in Cluj for clients abroad</p>
+                <dl class="job-story">
+                  <div><dt>What I did</dt><dd>Rails backends and API integrations for client web and mobile apps, side by side with design and mobile teams.</dd></div>
+                  <div><dt>What changed</dt><dd>Tests and CI on every project, so client releases got faster and safer.</dd></div>
+                </dl>
+                <div class="job-links"><a class="work-link" href="https://www.wolfpack-digital.com" target="_blank" rel="noopener">wolfpack-digital.com<svg class="i"><use href="#i-arrow"/></svg></a></div>
+              </div>
+            </details>
+          </li>
+          <li>
+            <details class="job">
+              <summary>
+                <span class="job-year">2015</span>
+                <span class="job-name"><strong>Freelance</strong><small>Resetar M, then Casa din Piatra</small></span>
+                <span class="job-line">First paid work: fast, phone-first online shops</span>
+                <span class="job-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="job-body">
+                <p class="job-meta">Jun 2015 – Jan 2018 · WordPress developer, remote</p>
+                <dl class="job-story">
+                  <div><dt>What I did</dt><dd>WordPress themes and plugins for e-commerce sites.</dd></div>
+                  <div><dt>What changed</dt><dd>Shops that loaded fast on phones and stayed secure and up to date, for clients who notice every detail.</dd></div>
+                </dl>
+              </div>
+            </details>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="section section-alt" id="work">
+    <section class="section" id="portfolio">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="kicker">Portfolio</p>
+          <h2>Products I built <em>end to end</em>.</h2>
+          <p class="section-lead">From the first idea to the live site, used by real people. Click any card to see the product.</p>
+        </header>
+
+        <div class="work-grid work-grid-shots">
+          <a class="work work-own tile-green" href="https://topino.onrender.com" target="_blank" rel="noopener">
+            <span class="shot"><img src="shots/topino.webp" alt="The Topino site, with its desktop app open on a firm's dashboard" width="1040" height="731" loading="lazy" decoding="async"></span>
+            <div class="work-top"><span class="state state-live">Live demo</span><span class="years">2026</span></div>
+            <h3>Topino</h3>
+            <p><strong>A French tax firm's season in one desktop app.</strong> Wealth tax, income tax, non-resident returns and the tax portals together, built with a partner, with client files kept on the firm's own computer.</p>
+            <ul class="stack"><li>Electron</li><li>React</li><li>FastAPI</li><li>Python</li></ul>
+            <span class="work-link">topino.onrender.com<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="work work-own tile-coral" href="https://biddo.ro" target="_blank" rel="noopener">
+            <span class="shot"><img src="shots/biddo.webp" alt="The Biddo site, with a seller live on video inside a phone" width="1040" height="731" loading="lazy" decoding="async"></span>
+            <div class="work-top"><span class="state state-soon">Launching soon</span><span class="years">2026</span></div>
+            <h3>Biddo</h3>
+            <p><strong>Live shopping where the buyer's money waits for the parcel.</strong> Sellers in Romania go live on video, viewers chat and buy during the show, and the money is held until the parcel arrives.</p>
+            <ul class="stack"><li>NestJS</li><li>React</li><li>Stripe</li><li>LiveKit</li></ul>
+            <span class="work-link">biddo.ro<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="work work-own tile-blue" href="https://atomic-performance.onrender.com" target="_blank" rel="noopener">
+            <span class="shot"><img src="shots/atomic-performance.webp" alt="The Atomic Performance site, with an athlete's session calendar" width="1040" height="731" loading="lazy" decoding="async"></span>
+            <div class="work-top"><span class="state state-live">Live</span><span class="years">2026</span></div>
+            <h3>Atomic Performance</h3>
+            <p><strong>A gym's trainers and athletes, run from their phones.</strong> Packages, attendance, training plans and tests, and a page where every athlete sees today's workout.</p>
+            <ul class="stack"><li>Next.js</li><li>React</li><li>Prisma</li><li>PostgreSQL</li></ul>
+            <span class="work-link">atomic-performance<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="work work-own tile-carbon" href="https://rxr-performance.ro" target="_blank" rel="noopener">
+            <span class="shot"><img src="shots/rxr-performance.webp" alt="The RXR Performance site, with a power chart for a BMW 320d" width="1040" height="731" loading="lazy" decoding="async"></span>
+            <div class="work-top"><span class="state state-live">Live</span><span class="years">2025</span></div>
+            <h3>RXR Performance</h3>
+            <p><strong>My own tuning workshop, and the site I built for it.</strong> Engine and gearbox tuning, BMW coding and diagnostics in Cluj-Napoca. I run the shop.</p>
+            <ul class="stack"><li>My business</li><li>HTML</li><li>CSS</li><li>SEO</li></ul>
+            <span class="work-link">rxr-performance.ro<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="work work-own tile-amber" href="https://tunelens.onrender.com" target="_blank" rel="noopener">
+            <span class="shot"><img src="shots/tunelens.webp" alt="The TuneLens site, with a sample log report and its verdict" width="1040" height="731" loading="lazy" decoding="async"></span>
+            <div class="work-top"><span class="state state-live">Live demo</span><span class="years">2026</span></div>
+            <h3>TuneLens</h3>
+            <p><strong>A tune check-up in seconds, not by hand.</strong> Upload a datalog and get clear charts, a SAFE, REVIEW or PROBLEM verdict, and an AI-written review.</p>
+            <ul class="stack"><li>Rails</li><li>React</li><li>TypeScript</li><li>AI</li></ul>
+            <span class="work-link">tunelens.onrender.com<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="work work-own tile-lilac" href="https://getassista.com" target="_blank" rel="noopener">
+            <span class="shot"><img src="shots/assista.webp" alt="The Assista site, with AI agents writing at a long desk" width="1040" height="731" loading="lazy" decoding="async"></span>
+            <div class="work-top"><span class="state state-live">Live</span><span class="years">2025 – 2026</span></div>
+            <h3>Assista AI</h3>
+            <p><strong>Social posts in your own voice, published only when you say so.</strong> An AI ghostwriter, built with its founder. It writes posts, images and carousels in your voice and brand for LinkedIn, Instagram, Facebook and X.</p>
+            <ul class="stack"><li>Next.js</li><li>Rails</li><li>Sidekiq</li><li>OpenAI</li></ul>
+            <span class="work-link">getassista.com<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+          <a class="work work-own work-gh" href="https://github.com/raresroca05" target="_blank" rel="noopener">
+            <div class="work-top"><span class="state">Open source</span><span class="years">Code</span></div>
+            <h3>More on GitHub</h3>
+            <p>Experiments, forks and small tools I've written along the way.</p>
+            <span class="work-link"><svg class="i i-lead"><use href="#i-github"/></svg>github.com/raresroca05<svg class="i"><use href="#i-arrow"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">What I do</p>
           <h2>I build it, ship it and <em>own</em> it.</h2>
         </header>
 
-        <div class="cards">
-          <article class="card">
-            <h3>Rails backends and APIs</h3>
-            <p>APIs for web and mobile apps, clean data models, and code the next person can read without a guide. My home ground.</p>
-          </article>
-          <article class="card">
-            <h3>Jobs that don't get lost</h3>
-            <p>Sidekiq and Redis workflows with retries, queues, webhooks and third-party syncs that recover on their own.</p>
-          </article>
-          <article class="card">
-            <h3>Data you can trust</h3>
-            <p>PostgreSQL and MySQL migrations, clean-ups, indexes and query tuning. I fix the cause, not the symptom.</p>
-          </article>
-          <article class="card">
-            <h3>Owning it in production</h3>
-            <p>I don't hand over and walk away. Logs, SQL, the fix, the test, the rollout and the check that it really worked.</p>
-          </article>
-          <article class="card">
-            <h3>React front ends</h3>
-            <p>React and TypeScript screens that fit the backend behind them, built with the product team, not after it.</p>
-          </article>
-          <article class="card">
-            <h3>AI in the workflow</h3>
-            <p>Claude Code, Cursor and custom skills to explore, build and review faster. Docs, code and tests stay the source of truth.</p>
-          </article>
-        </div>
-
-        <div class="how">
-          <h3 class="how-title">How I work</h3>
-          <ul class="principles">
-            <li><strong>Own the outcome, not the ticket.</strong> From the first question to the follow-up after release, it's mine.</li>
-            <li><strong>Small steps beat big rewrites.</strong> I modernise old code bit by bit, with tests and monitoring around what matters.</li>
-            <li><strong>Talk in impact.</strong> I explain the risk, the options and my recommendation, in words everyone in the room understands.</li>
-            <li><strong>Ask early.</strong> Unclear requirements get questions on day one, and a small first version if doubt remains.</li>
-          </ul>
-        </div>
+        <ul class="skills">
+          <li><strong>Rails backends and APIs</strong><span>APIs for web and mobile apps, clean data models, and code the next person can read without a guide. My home ground.</span></li>
+          <li><strong>Jobs that don't get lost</strong><span>Sidekiq and Redis workflows with retries, queues, webhooks and third-party syncs that recover on their own.</span></li>
+          <li><strong>Data you can trust</strong><span>PostgreSQL and MySQL migrations, clean-ups, indexes and query tuning. I fix the cause, not the symptom.</span></li>
+          <li><strong>Owning it in production</strong><span>I don't hand over and walk away. Logs, SQL, the fix, the test, the rollout and the check that it really worked.</span></li>
+          <li><strong>React front ends</strong><span>React and TypeScript screens that fit the backend behind them, built with the product team, not after it.</span></li>
+          <li><strong>AI in the workflow</strong><span>Claude Code, Cursor and custom skills to explore, build and review faster. Docs, code and tests stay the source of truth.</span></li>
+        </ul>
 
         <div class="toolbox">
           <h3 class="how-title">Toolbox</h3>
@@ -346,145 +480,16 @@
             <li>OpenAI API</li>
           </ul>
         </div>
-      </div>
-    </section>
 
-    <section class="section" id="portfolio">
-      <div class="wrap">
-        <header class="section-head">
-          <p class="kicker">Portfolio</p>
-          <h2>Products I've <em>helped build</em>.</h2>
-          <p class="section-lead">Real products, used by real people. Click any card to see the product.</p>
-        </header>
-
-        <div class="work-grid">
-          <a class="work work-feature" href="https://florio.com" target="_blank" rel="noopener">
-            <div class="work-top"><span class="state state-live">Latest</span><span class="years">Mar 2026 – now</span></div>
-            <div class="feature-body">
-              <div>
-                <span class="tag">Digital health</span>
-                <h3>Florio</h3>
-                <p>Apps from Munich that help people with rare diseases follow their treatment and stay close to their care teams. I build features on the Rails platform those apps share.</p>
-              </div>
-              <ul class="feature-list" aria-label="Florio apps">
-                <li>florio HAEMO</li>
-                <li>florio HAEMO Kids</li>
-                <li>florio ITP</li>
-                <li>florio PNH</li>
-                <li>florio NEPHREE</li>
-                <li>florio TRICARE</li>
-              </ul>
-            </div>
-            <span class="work-link">florio.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work" href="https://www.intercom.com" target="_blank" rel="noopener">
-            <div class="work-top"><span class="tag">Customer service</span><span class="years">2025 – 2026</span></div>
-            <h3>Intercom</h3>
-            <p>The AI-first customer service platform behind Fin, used by 30,000+ businesses. Full-stack product features in Rails and React.</p>
-            <span class="work-link">intercom.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work" href="https://www.doctolib.fr" target="_blank" rel="noopener">
-            <div class="work-top"><span class="tag">Healthcare</span><span class="years">2023 – 2024</span></div>
-            <h3>Doctolib</h3>
-            <p>Online doctor booking for patients across France, Germany and Italy. I built Rails and React features with a close eye on data, speed and reliability.</p>
-            <span class="work-link">doctolib.fr<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work" href="https://deliveroo.co.uk" target="_blank" rel="noopener">
-            <div class="work-top"><span class="tag">Food delivery</span><span class="years">2022 – 2023</span></div>
-            <h3>Deliveroo</h3>
-            <p>Food delivery across the UK and Europe. Backend and frontend work in a high-volume ordering system, plus safer releases.</p>
-            <span class="work-link">deliveroo.co.uk<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work" href="https://www.mayzing.com" target="_blank" rel="noopener">
-            <div class="work-top"><span class="tag">E-commerce</span><span class="years">2021 – 2022</span></div>
-            <h3>Mayzing</h3>
-            <p>Print-on-demand merch, sold worldwide with no stock. Formerly Moteefe. Rails services, faster queries and better monitoring.</p>
-            <span class="work-link">mayzing.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <article class="work work-multi">
-            <div class="work-top"><span class="tag">Fitness</span><span class="years">2020 – 2021</span></div>
-            <h3>THENX <span class="amp">&amp;</span> Heria Pro</h3>
-            <p>Chris Heria's calisthenics training apps on web and mobile, 15M+ users. I led the move from a PHP API to Rails and from MySQL to PostgreSQL.</p>
-            <div class="work-links">
-              <a class="work-link" href="https://thenx.com" target="_blank" rel="noopener">thenx.com<svg class="i"><use href="#i-arrow"/></svg></a>
-              <a class="work-link" href="https://heriapro.com" target="_blank" rel="noopener">heriapro.com<svg class="i"><use href="#i-arrow"/></svg></a>
-            </div>
-          </article>
-          <a class="work" href="https://www.3pillarglobal.com" target="_blank" rel="noopener">
-            <div class="work-top"><span class="tag">Product engineering</span><span class="years">2019 – 2020</span></div>
-            <h3>3Pillar Global</h3>
-            <p>Software products for clients around the world. Backend services, SQL tuning and better test and deploy pipelines.</p>
-            <span class="work-link">3pillarglobal.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work" href="https://www.wolfpack-digital.com" target="_blank" rel="noopener">
-            <div class="work-top"><span class="tag">Agency</span><span class="years">2018 – 2019</span></div>
-            <h3>Wolfpack Digital</h3>
-            <p>Web and mobile apps built in Cluj for clients abroad. Rails backends, API integrations and CI improvements.</p>
-            <span class="work-link">wolfpack-digital.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-        </div>
-
-        <header class="sub-head">
-          <h3>Independent work</h3>
-          <p>Products I designed and built end to end, from the first idea to the live site.</p>
-        </header>
-
-        <div class="work-grid work-grid-shots">
-          <a class="work work-own tile-green" href="https://topino.onrender.com" target="_blank" rel="noopener">
-            <span class="shot"><img src="shots/topino.webp" alt="The Topino site, with its desktop app open on a firm's dashboard" width="1040" height="731" loading="lazy" decoding="async"></span>
-            <div class="work-top"><span class="state state-live">Live demo</span><span class="years">2026</span></div>
-            <h3>Topino</h3>
-            <p>Software for French tax firms, built with a partner. Wealth tax, income tax, non-resident returns and the tax portals in one desktop app, with client files kept on the firm's own computer.</p>
-            <ul class="stack"><li>Electron</li><li>React</li><li>FastAPI</li><li>Python</li></ul>
-            <span class="work-link">topino.onrender.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work work-own tile-coral" href="https://biddo.ro" target="_blank" rel="noopener">
-            <span class="shot"><img src="shots/biddo.webp" alt="The Biddo site, with a seller live on video inside a phone" width="1040" height="731" loading="lazy" decoding="async"></span>
-            <div class="work-top"><span class="state state-soon">Launching soon</span><span class="years">2026</span></div>
-            <h3>Biddo</h3>
-            <p>Live shopping for Romania. Sellers go live on video, viewers chat and buy during the show, and the money is held until the parcel arrives.</p>
-            <ul class="stack"><li>NestJS</li><li>React</li><li>Stripe</li><li>LiveKit</li></ul>
-            <span class="work-link">biddo.ro<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work work-own tile-blue" href="https://atomic-performance.onrender.com" target="_blank" rel="noopener">
-            <span class="shot"><img src="shots/atomic-performance.webp" alt="The Atomic Performance site, with an athlete's session calendar" width="1040" height="731" loading="lazy" decoding="async"></span>
-            <div class="work-top"><span class="state state-live">Live</span><span class="years">2026</span></div>
-            <h3>Atomic Performance</h3>
-            <p>A phone-first app for physical trainers and their athletes. Packages, attendance, training plans, tests and a page where every athlete sees today's workout.</p>
-            <ul class="stack"><li>Next.js</li><li>React</li><li>Prisma</li><li>PostgreSQL</li></ul>
-            <span class="work-link">atomic-performance<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work work-own tile-carbon" href="https://rxr-performance.ro" target="_blank" rel="noopener">
-            <span class="shot"><img src="shots/rxr-performance.webp" alt="The RXR Performance site, with a power chart for a BMW 320d" width="1040" height="731" loading="lazy" decoding="async"></span>
-            <div class="work-top"><span class="state state-live">Live</span><span class="years">2025</span></div>
-            <h3>RXR Performance</h3>
-            <p>My own car tuning workshop in Cluj-Napoca: engine and gearbox tuning, BMW coding and diagnostics. I run the shop and built its site.</p>
-            <ul class="stack"><li>My business</li><li>HTML</li><li>CSS</li><li>SEO</li></ul>
-            <span class="work-link">rxr-performance.ro<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work work-own tile-amber" href="https://tunelens.onrender.com" target="_blank" rel="noopener">
-            <span class="shot"><img src="shots/tunelens.webp" alt="The TuneLens site, with a sample log report and its verdict" width="1040" height="731" loading="lazy" decoding="async"></span>
-            <div class="work-top"><span class="state state-live">Live demo</span><span class="years">2026</span></div>
-            <h3>TuneLens</h3>
-            <p>A check-up for car tunes. Upload a datalog and get clear charts, a SAFE, REVIEW or PROBLEM verdict, and an AI-written review in seconds.</p>
-            <ul class="stack"><li>Rails</li><li>React</li><li>TypeScript</li><li>AI</li></ul>
-            <span class="work-link">tunelens.onrender.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work work-own tile-lilac" href="https://getassista.com" target="_blank" rel="noopener">
-            <span class="shot"><img src="shots/assista.webp" alt="The Assista site, with AI agents writing at a long desk" width="1040" height="731" loading="lazy" decoding="async"></span>
-            <div class="work-top"><span class="state state-live">Live</span><span class="years">2025 – 2026</span></div>
-            <h3>Assista AI</h3>
-            <p>An AI ghostwriter, built with its founder. It writes posts, images and carousels in your voice and brand, and publishes them to LinkedIn, Instagram, Facebook and X only once you approve.</p>
-            <ul class="stack"><li>Next.js</li><li>Rails</li><li>Sidekiq</li><li>OpenAI</li></ul>
-            <span class="work-link">getassista.com<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-          <a class="work work-own work-gh" href="https://github.com/raresroca05" target="_blank" rel="noopener">
-            <div class="work-top"><span class="state">Open source</span><span class="years">Code</span></div>
-            <h3>More on GitHub</h3>
-            <p>Experiments, forks and small tools I've written along the way.</p>
-            <span class="work-link"><svg class="i i-lead"><use href="#i-github"/></svg>github.com/raresroca05<svg class="i"><use href="#i-arrow"/></svg></span>
-          </a>
-        </div>
+        <details class="fold">
+          <summary><span class="how-title">How I work</span><span class="fold-hint">Four habits</span><span class="job-toggle" aria-hidden="true"></span></summary>
+          <ul class="principles">
+            <li><strong>Own the outcome, not the ticket.</strong> From the first question to the follow-up after release, it's mine.</li>
+            <li><strong>Small steps beat big rewrites.</strong> I modernise old code bit by bit, with tests and monitoring around what matters.</li>
+            <li><strong>Talk in impact.</strong> I explain the risk, the options and my recommendation, in words everyone in the room understands.</li>
+            <li><strong>Ask early.</strong> Unclear requirements get questions on day one, and a small first version if doubt remains.</li>
+          </ul>
+        </details>
       </div>
     </section>
 
@@ -565,6 +570,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=2026-12-08b" defer></script>
+  <script src="main.js?v=2026-12-08c" defer></script>
 </body>
 </html>
