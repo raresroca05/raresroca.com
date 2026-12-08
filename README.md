@@ -9,7 +9,8 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 |---|---|
 | `index.html` | The whole site, one page |
 | `styles.css` | The look, light and dark |
-| `main.js` | Theme switch, phone menu, copy email, fade-in on scroll |
+| `main.js` | Theme switch, menu highlight, copy email, fade-in on scroll |
+| `shots/` | Pictures of my own products, shown on their portfolio cards |
 | `404.html` | The "page not found" page GitHub Pages shows |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |

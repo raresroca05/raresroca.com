@@ -2,7 +2,6 @@
   var root = document.documentElement;
   var nav = document.querySelector('.nav');
   var links = document.getElementById('nav-links');
-  var menuBtn = document.querySelector('.menu-toggle');
   var themeBtn = document.querySelector('.theme-toggle');
   var themeMeta = document.querySelectorAll('meta[name="theme-color"]');
 
@@ -24,24 +23,6 @@
     paintMeta();
   });
   if (root.getAttribute('data-theme')) paintMeta();
-
-  function closeMenu() {
-    links.classList.remove('open');
-    menuBtn.setAttribute('aria-expanded', 'false');
-    menuBtn.setAttribute('aria-label', 'Open menu');
-  }
-
-  menuBtn.addEventListener('click', function () {
-    var open = links.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', String(open));
-    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  });
-  links.addEventListener('click', function (e) {
-    if (e.target.closest('a')) closeMenu();
-  });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape') closeMenu();
-  });
 
   function onScroll() {
     nav.classList.toggle('scrolled', window.scrollY > 8);
