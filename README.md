@@ -9,7 +9,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 |---|---|
 | `index.html` | The whole site, one page |
 | `styles.css` | The look, light and dark |
-| `main.js` | Theme switch, menu highlight, copy email, fade-in on scroll |
+| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself |
 | `shots/` | Pictures of my own products, shown on their portfolio cards |
 | `404.html` | The "page not found" page GitHub Pages shows |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
@@ -61,6 +61,9 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 
 - Text: edit `index.html`.
 - A new CV: replace `rares-roca-cv.pdf` with a file of the same name.
-- Colours: the variables at the top of `styles.css`.
+- Colours: the variables at the top of `styles.css`. Each own product's picture sits on a colour
+  tile: give its card one of the `tile-` classes from `styles.css` (green, coral, blue, carbon,
+  amber, lilac).
 - After a change to `styles.css` or `main.js`: set the `?v=` on its links in `index.html` and
-  `404.html` to that day's date, so browsers fetch the new file instead of a saved copy.
+  `404.html` to that day's date (add a letter for a second change the same day), so browsers
+  fetch the new file instead of a saved copy.

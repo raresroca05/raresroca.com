@@ -12,7 +12,7 @@
   }
 
   function paintMeta() {
-    var color = currentTheme() === 'dark' ? '#0e1116' : '#f6f4ef';
+    var color = currentTheme() === 'dark' ? '#121212' : '#ffffff';
     themeMeta.forEach(function (m) { m.setAttribute('content', color); });
   }
 
@@ -43,21 +43,6 @@
     } else {
       chart.classList.add('play');
     }
-  }
-
-  var reveals = document.querySelectorAll('.reveal');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('in');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    reveals.forEach(function (el) { io.observe(el); });
-  } else {
-    reveals.forEach(function (el) { el.classList.add('in'); });
   }
 
   var sections = ['story', 'work', 'portfolio', 'contact'].map(function (id) {

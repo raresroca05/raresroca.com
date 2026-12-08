@@ -7,8 +7,8 @@
   <meta name="description" content="Rares Roca, senior full-stack engineer in Cluj-Napoca, Romania. I build products with Rails, React and PostgreSQL and own them end to end, for teams like Florio, Intercom, Doctolib, Deliveroo and THENX.">
   <meta name="author" content="Rares Roca">
   <link rel="canonical" href="https://raresroca.com/">
-  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e1116" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://raresroca.com/">
   <meta property="og:title" content="Rares Roca — Senior Full-Stack Engineer">
@@ -27,8 +27,8 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-12-08">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=2026-12-08b">
   <script>
     (function () {
       document.documentElement.classList.add('js');
@@ -78,7 +78,6 @@
   <header class="nav">
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Rares Roca, back to top">
-        <span class="brand-mark">RR</span>
         <span class="brand-name">Rares Roca</span>
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Main">
@@ -88,6 +87,7 @@
         <a href="#contact">Contact</a>
       </nav>
       <div class="nav-tools">
+        <a class="btn btn-primary btn-sm nav-cta" href="mailto:rares.roca05@gmail.com">Say hello</a>
         <button class="icon-btn theme-toggle" type="button" aria-label="Switch light or dark theme">
           <svg class="i i-sun"><use href="#i-sun"/></svg>
           <svg class="i i-moon"><use href="#i-moon"/></svg>
@@ -185,14 +185,14 @@
 
     <section class="section" id="story">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="kicker"><span>01</span> My story</p>
+        <header class="section-head">
+          <p class="kicker">My story</p>
           <h2>From WordPress shops to platforms <em>millions</em> use.</h2>
           <p class="section-lead">I went to school in Cluj-Napoca and I still live here. I started by building online shops, fell for Ruby, and have spent most of my career in remote product teams across Europe and the US.</p>
         </header>
 
         <ol class="timeline">
-          <li class="reveal">
+          <li>
             <span class="t-year">2015</span>
             <div class="t-body">
               <h3>First paid work</h3>
@@ -200,7 +200,7 @@
               <p>WordPress themes and plugins for e-commerce sites. Fast pages, phones first, and clients who notice every detail.</p>
             </div>
           </li>
-          <li class="reveal">
+          <li>
             <span class="t-year">2018</span>
             <div class="t-body">
               <h3>Ruby on Rails, in Cluj</h3>
@@ -208,7 +208,7 @@
               <p>Rails backends and APIs for client apps, working side by side with design and mobile teams. This is where Rails became home.</p>
             </div>
           </li>
-          <li class="reveal">
+          <li>
             <span class="t-year">2019</span>
             <div class="t-body">
               <h3>Bigger systems, and going independent</h3>
@@ -216,7 +216,7 @@
               <p>Backend services and SQL tuning for customer products. The same year I started taking remote work on my own, and started my degree at Babeș-Bolyai University.</p>
             </div>
           </li>
-          <li class="reveal t-highlight">
+          <li class="t-highlight">
             <span class="t-year">2020</span>
             <div class="t-body">
               <h3>Moving 15 million users to Rails</h3>
@@ -224,7 +224,7 @@
               <p>I led the move of a legacy PHP API to Ruby on Rails for a fitness platform with more than 15 million users. I moved the data from MySQL to PostgreSQL and fixed duplicate users and Stripe subscriptions on the way, without breaking anything for paying customers.</p>
             </div>
           </li>
-          <li class="reveal">
+          <li>
             <span class="t-year">2021</span>
             <div class="t-body">
               <h3>Commerce at scale</h3>
@@ -232,7 +232,7 @@
               <p>Rails services for a print-on-demand commerce platform. Faster queries, safer releases and better monitoring, so incidents got shorter.</p>
             </div>
           </li>
-          <li class="reveal">
+          <li>
             <span class="t-year">2022</span>
             <div class="t-body">
               <h3>Food delivery, where every second counts</h3>
@@ -240,7 +240,7 @@
               <p>Backend and frontend work in a high-scale ordering system. Refactored old services, tuned the database and tightened CI so releases stopped being scary.</p>
             </div>
           </li>
-          <li class="reveal t-highlight">
+          <li class="t-highlight">
             <span class="t-year">2023</span>
             <div class="t-body">
               <h3>Healthcare, and wearing every hat</h3>
@@ -248,7 +248,7 @@
               <p>Rails and React features for a healthcare platform millions of patients rely on. Every two weeks I rotated through product manager, feature architect and tech lead roles.</p>
             </div>
           </li>
-          <li class="reveal t-highlight">
+          <li class="t-highlight">
             <span class="t-year">2025</span>
             <div class="t-body">
               <h3>Customer service for 30,000+ businesses</h3>
@@ -256,7 +256,7 @@
               <p>Product features end to end in Rails and React, for the customer service platform behind Fin, Intercom's AI agent. A large, mature codebase taught me to ship small, ship often and own what I ship.</p>
             </div>
           </li>
-          <li class="reveal">
+          <li>
             <span class="t-year">2025</span>
             <div class="t-body">
               <h3>AI becomes part of the job</h3>
@@ -264,7 +264,7 @@
               <p>In parallel I started building Assista with its founder: an AI ghostwriter that writes posts in your own voice and publishes only once you approve. It changed how I work: today I plan, build and review with Claude Code and my own custom skills, with tests as the final judge.</p>
             </div>
           </li>
-          <li class="reveal t-now">
+          <li class="t-now">
             <span class="t-year">Now</span>
             <div class="t-body">
               <h3>Health apps for rare diseases</h3>
@@ -278,45 +278,39 @@
 
     <section class="section section-alt" id="work">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="kicker"><span>02</span> What I do</p>
+        <header class="section-head">
+          <p class="kicker">What I do</p>
           <h2>I build it, ship it and <em>own</em> it.</h2>
         </header>
 
         <div class="cards">
-          <article class="card reveal">
-            <span class="card-num">A</span>
+          <article class="card">
             <h3>Rails backends and APIs</h3>
             <p>APIs for web and mobile apps, clean data models, and code the next person can read without a guide. My home ground.</p>
           </article>
-          <article class="card reveal">
-            <span class="card-num">B</span>
+          <article class="card">
             <h3>Jobs that don't get lost</h3>
             <p>Sidekiq and Redis workflows with retries, queues, webhooks and third-party syncs that recover on their own.</p>
           </article>
-          <article class="card reveal">
-            <span class="card-num">C</span>
+          <article class="card">
             <h3>Data you can trust</h3>
             <p>PostgreSQL and MySQL migrations, clean-ups, indexes and query tuning. I fix the cause, not the symptom.</p>
           </article>
-          <article class="card reveal">
-            <span class="card-num">D</span>
+          <article class="card">
             <h3>Owning it in production</h3>
             <p>I don't hand over and walk away. Logs, SQL, the fix, the test, the rollout and the check that it really worked.</p>
           </article>
-          <article class="card reveal">
-            <span class="card-num">E</span>
+          <article class="card">
             <h3>React front ends</h3>
             <p>React and TypeScript screens that fit the backend behind them, built with the product team, not after it.</p>
           </article>
-          <article class="card reveal">
-            <span class="card-num">F</span>
+          <article class="card">
             <h3>AI in the workflow</h3>
             <p>Claude Code, Cursor and custom skills to explore, build and review faster. Docs, code and tests stay the source of truth.</p>
           </article>
         </div>
 
-        <div class="how reveal">
+        <div class="how">
           <h3 class="how-title">How I work</h3>
           <ul class="principles">
             <li><strong>Own the outcome, not the ticket.</strong> From the first question to the follow-up after release, it's mine.</li>
@@ -326,7 +320,7 @@
           </ul>
         </div>
 
-        <div class="toolbox reveal">
+        <div class="toolbox">
           <h3 class="how-title">Toolbox</h3>
           <ul class="chips">
             <li class="chip-strong">Ruby</li>
@@ -357,14 +351,14 @@
 
     <section class="section" id="portfolio">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="kicker"><span>03</span> Portfolio</p>
+        <header class="section-head">
+          <p class="kicker">Portfolio</p>
           <h2>Products I've <em>helped build</em>.</h2>
           <p class="section-lead">Real products, used by real people. Click any card to see the product.</p>
         </header>
 
         <div class="work-grid">
-          <a class="work work-feature reveal" href="https://florio.com" target="_blank" rel="noopener">
+          <a class="work work-feature" href="https://florio.com" target="_blank" rel="noopener">
             <div class="work-top"><span class="state state-live">Latest</span><span class="years">Mar 2026 – now</span></div>
             <div class="feature-body">
               <div>
@@ -383,31 +377,31 @@
             </div>
             <span class="work-link">florio.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work reveal" href="https://www.intercom.com" target="_blank" rel="noopener">
+          <a class="work" href="https://www.intercom.com" target="_blank" rel="noopener">
             <div class="work-top"><span class="tag">Customer service</span><span class="years">2025 – 2026</span></div>
             <h3>Intercom</h3>
             <p>The AI-first customer service platform behind Fin, used by 30,000+ businesses. Full-stack product features in Rails and React.</p>
             <span class="work-link">intercom.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work reveal" href="https://www.doctolib.fr" target="_blank" rel="noopener">
+          <a class="work" href="https://www.doctolib.fr" target="_blank" rel="noopener">
             <div class="work-top"><span class="tag">Healthcare</span><span class="years">2023 – 2024</span></div>
             <h3>Doctolib</h3>
             <p>Online doctor booking for patients across France, Germany and Italy. I built Rails and React features with a close eye on data, speed and reliability.</p>
             <span class="work-link">doctolib.fr<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work reveal" href="https://deliveroo.co.uk" target="_blank" rel="noopener">
+          <a class="work" href="https://deliveroo.co.uk" target="_blank" rel="noopener">
             <div class="work-top"><span class="tag">Food delivery</span><span class="years">2022 – 2023</span></div>
             <h3>Deliveroo</h3>
             <p>Food delivery across the UK and Europe. Backend and frontend work in a high-volume ordering system, plus safer releases.</p>
             <span class="work-link">deliveroo.co.uk<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work reveal" href="https://www.mayzing.com" target="_blank" rel="noopener">
+          <a class="work" href="https://www.mayzing.com" target="_blank" rel="noopener">
             <div class="work-top"><span class="tag">E-commerce</span><span class="years">2021 – 2022</span></div>
             <h3>Mayzing</h3>
             <p>Print-on-demand merch, sold worldwide with no stock. Formerly Moteefe. Rails services, faster queries and better monitoring.</p>
             <span class="work-link">mayzing.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <article class="work work-multi reveal">
+          <article class="work work-multi">
             <div class="work-top"><span class="tag">Fitness</span><span class="years">2020 – 2021</span></div>
             <h3>THENX <span class="amp">&amp;</span> Heria Pro</h3>
             <p>Chris Heria's calisthenics training apps on web and mobile, 15M+ users. I led the move from a PHP API to Rails and from MySQL to PostgreSQL.</p>
@@ -416,13 +410,13 @@
               <a class="work-link" href="https://heriapro.com" target="_blank" rel="noopener">heriapro.com<svg class="i"><use href="#i-arrow"/></svg></a>
             </div>
           </article>
-          <a class="work reveal" href="https://www.3pillarglobal.com" target="_blank" rel="noopener">
+          <a class="work" href="https://www.3pillarglobal.com" target="_blank" rel="noopener">
             <div class="work-top"><span class="tag">Product engineering</span><span class="years">2019 – 2020</span></div>
             <h3>3Pillar Global</h3>
             <p>Software products for clients around the world. Backend services, SQL tuning and better test and deploy pipelines.</p>
             <span class="work-link">3pillarglobal.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work reveal" href="https://www.wolfpack-digital.com" target="_blank" rel="noopener">
+          <a class="work" href="https://www.wolfpack-digital.com" target="_blank" rel="noopener">
             <div class="work-top"><span class="tag">Agency</span><span class="years">2018 – 2019</span></div>
             <h3>Wolfpack Digital</h3>
             <p>Web and mobile apps built in Cluj for clients abroad. Rails backends, API integrations and CI improvements.</p>
@@ -430,13 +424,13 @@
           </a>
         </div>
 
-        <header class="sub-head reveal">
+        <header class="sub-head">
           <h3>Independent work</h3>
           <p>Products I designed and built end to end, from the first idea to the live site.</p>
         </header>
 
         <div class="work-grid work-grid-shots">
-          <a class="work work-own reveal" href="https://topino.onrender.com" target="_blank" rel="noopener">
+          <a class="work work-own tile-green" href="https://topino.onrender.com" target="_blank" rel="noopener">
             <span class="shot"><img src="shots/topino.webp" alt="The Topino site, with its desktop app open on a firm's dashboard" width="1040" height="731" loading="lazy" decoding="async"></span>
             <div class="work-top"><span class="state state-live">Live demo</span><span class="years">2026</span></div>
             <h3>Topino</h3>
@@ -444,7 +438,7 @@
             <ul class="stack"><li>Electron</li><li>React</li><li>FastAPI</li><li>Python</li></ul>
             <span class="work-link">topino.onrender.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work work-own reveal" href="https://biddo.ro" target="_blank" rel="noopener">
+          <a class="work work-own tile-coral" href="https://biddo.ro" target="_blank" rel="noopener">
             <span class="shot"><img src="shots/biddo.webp" alt="The Biddo site, with a seller live on video inside a phone" width="1040" height="731" loading="lazy" decoding="async"></span>
             <div class="work-top"><span class="state state-soon">Launching soon</span><span class="years">2026</span></div>
             <h3>Biddo</h3>
@@ -452,7 +446,7 @@
             <ul class="stack"><li>NestJS</li><li>React</li><li>Stripe</li><li>LiveKit</li></ul>
             <span class="work-link">biddo.ro<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work work-own reveal" href="https://atomic-performance.onrender.com" target="_blank" rel="noopener">
+          <a class="work work-own tile-blue" href="https://atomic-performance.onrender.com" target="_blank" rel="noopener">
             <span class="shot"><img src="shots/atomic-performance.webp" alt="The Atomic Performance site, with an athlete's session calendar" width="1040" height="731" loading="lazy" decoding="async"></span>
             <div class="work-top"><span class="state state-live">Live</span><span class="years">2026</span></div>
             <h3>Atomic Performance</h3>
@@ -460,7 +454,7 @@
             <ul class="stack"><li>Next.js</li><li>React</li><li>Prisma</li><li>PostgreSQL</li></ul>
             <span class="work-link">atomic-performance<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work work-own reveal" href="https://rxr-performance.ro" target="_blank" rel="noopener">
+          <a class="work work-own tile-carbon" href="https://rxr-performance.ro" target="_blank" rel="noopener">
             <span class="shot"><img src="shots/rxr-performance.webp" alt="The RXR Performance site, with a power chart for a BMW 320d" width="1040" height="731" loading="lazy" decoding="async"></span>
             <div class="work-top"><span class="state state-live">Live</span><span class="years">2025</span></div>
             <h3>RXR Performance</h3>
@@ -468,7 +462,7 @@
             <ul class="stack"><li>My business</li><li>HTML</li><li>CSS</li><li>SEO</li></ul>
             <span class="work-link">rxr-performance.ro<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work work-own reveal" href="https://tunelens.onrender.com" target="_blank" rel="noopener">
+          <a class="work work-own tile-amber" href="https://tunelens.onrender.com" target="_blank" rel="noopener">
             <span class="shot"><img src="shots/tunelens.webp" alt="The TuneLens site, with a sample log report and its verdict" width="1040" height="731" loading="lazy" decoding="async"></span>
             <div class="work-top"><span class="state state-live">Live demo</span><span class="years">2026</span></div>
             <h3>TuneLens</h3>
@@ -476,7 +470,7 @@
             <ul class="stack"><li>Rails</li><li>React</li><li>TypeScript</li><li>AI</li></ul>
             <span class="work-link">tunelens.onrender.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work work-own reveal" href="https://getassista.com" target="_blank" rel="noopener">
+          <a class="work work-own tile-lilac" href="https://getassista.com" target="_blank" rel="noopener">
             <span class="shot"><img src="shots/assista.webp" alt="The Assista site, with AI agents writing at a long desk" width="1040" height="731" loading="lazy" decoding="async"></span>
             <div class="work-top"><span class="state state-live">Live</span><span class="years">2025 – 2026</span></div>
             <h3>Assista AI</h3>
@@ -484,7 +478,7 @@
             <ul class="stack"><li>Next.js</li><li>Rails</li><li>Sidekiq</li><li>OpenAI</li></ul>
             <span class="work-link">getassista.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <a class="work work-own work-gh reveal" href="https://github.com/raresroca05" target="_blank" rel="noopener">
+          <a class="work work-own work-gh" href="https://github.com/raresroca05" target="_blank" rel="noopener">
             <div class="work-top"><span class="state">Open source</span><span class="years">Code</span></div>
             <h3>More on GitHub</h3>
             <p>Experiments, forks and small tools I've written along the way.</p>
@@ -496,12 +490,12 @@
 
     <section class="offclock" aria-labelledby="offclock-title">
       <div class="wrap offclock-grid">
-        <div class="reveal">
-          <p class="kicker kicker-light"><span>04</span> Off the clock</p>
+        <div>
+          <p class="kicker kicker-light">Off the clock</p>
           <h2 id="offclock-title">Cars, tuning, and the odd <em>sideways</em> lap.</h2>
           <p>I'm deeply into cars: tuning them, changing them and driving them. So much that I opened my own tuning workshop, <a class="inline-link" href="https://rxr-performance.ro" target="_blank" rel="noopener">RXR Performance</a>, in Cluj-Napoca. Track days and some part-time drifting keep my focus sharp, and they taught me the same thing good engineering does.</p>
         </div>
-        <blockquote class="quote reveal">
+        <blockquote class="quote">
           <p>“You've gotta deploy patience and you gotta love the process.”</p>
           <footer>— my GitHub bio, and how I try to work</footer>
         </blockquote>
@@ -510,18 +504,18 @@
 
     <section class="section contact" id="contact">
       <div class="wrap">
-        <header class="section-head reveal">
-          <p class="kicker"><span>05</span> Contact</p>
+        <header class="section-head">
+          <p class="kicker">Contact</p>
           <h2>Let's build something that <em>lasts</em>.</h2>
           <p class="section-lead">I'm open to long-term roles and interesting projects. Email is the fastest way to reach me.</p>
         </header>
 
-        <div class="contact-main reveal">
+        <div class="contact-main">
           <a class="email-big" href="mailto:rares.roca05@gmail.com">rares.roca05@gmail.com</a>
           <button class="btn btn-ghost copy-btn" type="button" data-copy="rares.roca05@gmail.com"><svg class="i"><use href="#i-copy"/></svg><span>Copy email</span></button>
         </div>
 
-        <ul class="contact-grid reveal">
+        <ul class="contact-grid">
           <li>
             <a href="https://www.linkedin.com/in/raresroca/" target="_blank" rel="noopener">
               <svg class="i"><use href="#i-linkedin"/></svg>
@@ -571,6 +565,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=2026-12-08" defer></script>
+  <script src="main.js?v=2026-12-08b" defer></script>
 </body>
 </html>
