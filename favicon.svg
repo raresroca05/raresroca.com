@@ -1,5 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="16" fill="#14181f"/>
-  <text x="31" y="41" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="24" font-weight="600" fill="#f6f4ef" letter-spacing="1">RR</text>
-  <circle cx="52" cy="52" r="7" fill="#e0512a" stroke="#14181f" stroke-width="3"/>
+  <style>
+    .tile { fill: #141414; }
+    .mark { fill: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #f2f2f0; }
+      .mark { fill: #141414; }
+    }
+  </style>
+  <rect class="tile" width="64" height="64" rx="18"/>
+  <text class="mark" x="32" y="43" text-anchor="middle" font-family="'Bricolage Grotesque', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="34" font-weight="800" letter-spacing="0.5">rr</text>
 </svg>

@@ -64,6 +64,8 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 - Colours: the variables at the top of `styles.css`. Each own product's picture sits on a colour
   tile: give its card one of the `tile-` classes from `styles.css` (green, coral, blue, carbon,
   amber, lilac).
-- After a change to `styles.css` or `main.js`: set the `?v=` on its links in `index.html` and
-  `404.html` to that day's date (add a letter for a second change the same day), so browsers
-  fetch the new file instead of a saved copy.
+- Share picture and phone icon: drawn from `og-image.html` and `apple-touch-icon.html` in the
+  `cv/share` folder next to this repo, with headless Chrome. The tab icon is `favicon.svg` itself.
+- After a change to `styles.css`, `main.js`, the share picture or an icon: set the `?v=` on its
+  links in `index.html` and `404.html` to that day's date (add a letter for a second change the
+  same day), so browsers and link previews fetch the new file instead of a saved copy.
