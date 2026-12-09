@@ -22,6 +22,16 @@
   --radius-sm: 16px;
   --font-sans: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --gutter: 24px;
+  --leading-text: 1.65;
+  --gap-cards: 16px;
+  --gap-rows: 12px;
+  --pad-card: 26px;
+  --gap-blocks: 24px;
+  --gap-lines: 18px;
+  --gap-label: 8px;
+  --gap-heading: 24px;
+  --gap-lead: 28px;
+  --gap-head: 64px;
   --max: 1180px;
   --frost: saturate(160%) blur(14px);
   color-scheme: light;
@@ -79,7 +89,7 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 17px;
-  line-height: 1.6;
+  line-height: var(--leading-text);
   font-optical-sizing: auto;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -246,7 +256,7 @@ em { font-style: normal; }
   display: flex;
   align-items: center;
   gap: 18px;
-  margin-bottom: 30px;
+  margin-bottom: 36px;
 }
 
 .avatar {
@@ -295,9 +305,9 @@ h1 {
 
 .lead {
   max-width: 58ch;
-  margin-top: 30px;
+  margin-top: 36px;
   font-size: 20px;
-  line-height: 1.55;
+  line-height: var(--leading-text);
   color: var(--ink-soft);
 }
 
@@ -306,7 +316,7 @@ h1 {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px;
-  margin-top: 34px;
+  margin-top: 40px;
 }
 
 .socials {
@@ -319,8 +329,8 @@ h1 {
   display: grid;
   grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   grid-template-rows: auto 1fr;
-  gap: 0 16px;
-  margin-top: 72px;
+  gap: 0 var(--gap-cards);
+  margin-top: 80px;
 }
 
 .tm-head {
@@ -329,7 +339,7 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 22px 26px 0;
+  padding: var(--pad-card) var(--pad-card) 0;
   border-radius: var(--radius) var(--radius) 0 0;
   background: var(--surface);
   font-size: 15px;
@@ -352,8 +362,8 @@ h1 {
   grid-column: 1;
   grid-row: 2;
   width: 100%;
-  height: auto;
-  padding: 18px 22px 20px;
+  height: 100%;
+  padding: 24px 22px 28px;
   border-radius: 0 0 var(--radius) var(--radius);
   background: var(--surface);
   overflow: visible;
@@ -392,15 +402,15 @@ h1 {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   grid-auto-rows: 1fr;
-  gap: 16px;
+  gap: var(--gap-cards);
 }
 
 .tm-read div {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 18px;
-  padding: 22px 24px;
+  gap: var(--gap-lines);
+  padding: var(--pad-card);
   border-radius: var(--radius);
   background: var(--surface);
 }
@@ -447,7 +457,7 @@ h1 {
 
 .section-head {
   max-width: 820px;
-  margin-bottom: 56px;
+  margin-bottom: var(--gap-head);
 }
 
 .kicker {
@@ -463,7 +473,7 @@ h1 {
 }
 
 h2 {
-  margin-top: 20px;
+  margin-top: var(--gap-heading);
   font-size: clamp(34px, 5vw, 62px);
   font-weight: 700;
   line-height: 1.02;
@@ -472,16 +482,16 @@ h2 {
 
 .section-lead {
   max-width: 60ch;
-  margin-top: 22px;
+  margin-top: var(--gap-lead);
   font-size: 19px;
-  line-height: 1.55;
+  line-height: var(--leading-text);
   color: var(--muted);
 }
 
 .jobs {
   --year-col: 96px;
   display: grid;
-  gap: 8px;
+  gap: var(--gap-rows);
 }
 
 .job {
@@ -494,7 +504,7 @@ h2 {
   grid-template-columns: var(--year-col) minmax(0, 250px) minmax(0, 1fr) 40px;
   align-items: center;
   gap: 20px;
-  padding: 20px 22px 20px 28px;
+  padding: var(--pad-card) 22px var(--pad-card) 28px;
   border-radius: var(--radius);
   list-style: none;
   cursor: pointer;
@@ -543,7 +553,7 @@ h2 {
 
 .job-name small {
   display: block;
-  margin-top: 3px;
+  margin-top: 5px;
   font-size: 14px;
   font-weight: 500;
   color: var(--muted);
@@ -552,7 +562,7 @@ h2 {
 .job-line {
   font-size: 17px;
   font-weight: 550;
-  line-height: 1.35;
+  line-height: 1.45;
   color: var(--ink-soft);
 }
 
@@ -582,9 +592,13 @@ h2 {
 .job-toggle::after { transform: rotate(90deg); }
 details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 
-.job-body { padding: 0 28px 28px calc(28px + var(--year-col) + 20px); }
+.job-body { padding: 6px 28px 34px calc(28px + var(--year-col) + 20px); }
+
+.jobs-more { margin-top: var(--gap-blocks); }
+.jobs-more[hidden] { display: none; }
 
 .job-meta {
+  max-width: 72ch;
   font-size: 15px;
   font-weight: 500;
   color: var(--muted);
@@ -592,9 +606,9 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 
 .job-story {
   display: grid;
-  gap: 10px;
+  gap: var(--gap-lines);
   max-width: 72ch;
-  margin-top: 14px;
+  margin-top: var(--gap-blocks);
 }
 
 .job-story div {
@@ -604,7 +618,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 }
 
 .job-story dt {
-  padding-top: 2px;
+  padding-top: 3px;
   font-size: 14px;
   font-weight: 650;
   color: var(--muted);
@@ -616,7 +630,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-top: 18px;
+  margin-top: var(--gap-blocks);
 }
 
 .job-tags li {
@@ -634,7 +648,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
   display: flex;
   flex-wrap: wrap;
   gap: 4px 20px;
-  margin-top: 16px;
+  margin-top: var(--gap-blocks);
 }
 
 .job-links .work-link { min-height: 24px; margin-top: 0; padding-top: 0; }
@@ -651,8 +665,8 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 
 .skills li {
   display: grid;
-  gap: 4px;
-  padding: 20px 0;
+  gap: var(--gap-label);
+  padding: var(--pad-card) 0;
   border-top: 1px solid var(--line);
 }
 
@@ -682,7 +696,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
   grid-template-columns: 240px minmax(0, 1fr) 40px;
   align-items: center;
   gap: 32px;
-  padding: 22px 0;
+  padding: var(--pad-card) 0;
   list-style: none;
   cursor: pointer;
 }
@@ -709,7 +723,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 
 .principles strong {
   display: block;
-  margin-bottom: 6px;
+  margin-bottom: var(--gap-label);
   font-size: 19px;
   font-weight: 650;
   color: var(--ink);
@@ -718,7 +732,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 .chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
 }
 
 .chips li {
@@ -742,7 +756,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
 .work-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
+  gap: var(--gap-cards);
 }
 
 .work {
@@ -750,7 +764,7 @@ details[open] > summary .job-toggle::after { transform: rotate(0deg); }
   display: flex;
   flex-direction: column;
   min-height: 250px;
-  padding: 26px 26px 24px;
+  padding: var(--pad-card);
   border-radius: var(--radius);
   background: var(--surface);
   transition: background-color .15s ease;
@@ -807,7 +821,7 @@ a.work:hover { background: var(--surface-2); }
 .work h3 .amp { font-weight: 400; color: var(--muted); }
 
 .work p {
-  margin-top: 10px;
+  margin-top: 14px;
   font-size: 16px;
   color: var(--muted);
 }
@@ -851,7 +865,7 @@ a.work:hover { background: var(--surface-2); }
 
 .work-grid-shots a.work:hover { background: none; }
 
-.work-grid-shots .work-top { margin: 18px 0 10px; }
+.work-grid-shots .work-top { margin: 22px 0 12px; }
 .work-grid-shots .state { background: var(--surface); }
 
 .tile-green { --tile: #dcebdd; }
@@ -892,7 +906,7 @@ a.work:hover { background: var(--surface-2); }
 .work-grid-shots .work p { font-size: 15.5px; }
 .work-grid-shots .work p strong {
   display: block;
-  margin-bottom: 4px;
+  margin-bottom: var(--gap-label);
   font-size: 17px;
   font-weight: 650;
   line-height: 1.35;
@@ -903,7 +917,7 @@ a.work:hover { background: var(--surface-2); }
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 16px;
+  margin-top: 20px;
 }
 
 .stack li {
@@ -951,7 +965,7 @@ a.work:hover { background: var(--surface-2); }
   box-shadow: inset 0 0 0 1px var(--deep-edge);
 }
 
-.offclock h2 { margin: 20px 0 22px; color: var(--deep-ink); }
+.offclock h2 { margin: var(--gap-heading) 0 var(--gap-lead); color: var(--deep-ink); }
 .offclock p { max-width: 52ch; font-size: 18px; color: var(--deep-muted); }
 
 .kicker-light { background: rgba(255, 255, 255, .1); color: var(--deep-ink); }
@@ -973,7 +987,7 @@ a.work:hover { background: var(--surface-2); }
 }
 
 .quote footer {
-  margin-top: 16px;
+  margin-top: 20px;
   font-size: 15px;
   color: var(--deep-muted);
 }
@@ -985,7 +999,7 @@ a.work:hover { background: var(--surface-2); }
   flex-wrap: wrap;
   align-items: center;
   gap: 20px 28px;
-  padding-bottom: 48px;
+  padding-bottom: 56px;
 }
 
 .email-big {
@@ -1005,15 +1019,15 @@ a.work:hover { background: var(--surface-2); }
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  gap: var(--gap-cards);
 }
 
 .contact-grid a, .contact-static {
   display: flex;
   align-items: center;
   gap: 16px;
-  min-height: 76px;
-  padding: 16px 20px;
+  min-height: 84px;
+  padding: 20px 24px;
   border-radius: var(--radius-sm);
   background: var(--surface);
   transition: background-color .15s ease;
@@ -1060,12 +1074,12 @@ a.work:hover { background: var(--surface-2); }
   text-align: center;
 }
 
-.lost h1 { margin: 22px auto 0; max-width: 14ch; }
-.lost p:not(.kicker) { max-width: 40ch; margin: 22px auto 34px; font-size: 18px; color: var(--muted); }
+.lost h1 { margin: var(--gap-heading) auto 0; max-width: 14ch; }
+.lost p:not(.kicker) { max-width: 40ch; margin: var(--gap-lead) auto 40px; font-size: 18px; color: var(--muted); }
 
 @media (max-width: 1000px) {
   .telemetry { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto; gap: 0; }
-  .tm-read { grid-column: 1; grid-row: 3; margin-top: 16px; }
+  .tm-read { grid-column: 1; grid-row: 3; margin-top: var(--gap-cards); }
   .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .jobs { --year-col: 76px; }
   .job > summary { grid-template-columns: var(--year-col) minmax(0, 200px) minmax(0, 1fr) 40px; }
@@ -1077,7 +1091,16 @@ a.work:hover { background: var(--surface-2); }
 }
 
 @media (max-width: 760px) {
-  :root { --gutter: 18px; }
+  :root {
+    --gutter: 18px;
+    --gap-cards: 12px;
+    --gap-rows: 10px;
+    --pad-card: 20px;
+    --gap-blocks: 20px;
+    --gap-lines: 16px;
+    --gap-lead: 22px;
+    --gap-head: 44px;
+  }
   body { font-size: 16px; }
   .nav-inner { height: 64px; }
   .nav-cta { display: none; }
@@ -1105,39 +1128,34 @@ a.work:hover { background: var(--surface-2); }
   .nav-links a:hover { background: none; }
   .nav-links a.active, .nav-links a.active:hover { background: var(--ink); color: var(--bg); }
   .hero { padding: 36px 0 8px; }
-  .intro { gap: 14px; margin-bottom: 24px; }
+  .intro { gap: 14px; margin-bottom: 28px; }
   .avatar { width: 60px; height: 60px; }
   .hello { font-size: 18px; }
-  .lead { margin-top: 22px; font-size: 18px; }
+  .lead { margin-top: 26px; font-size: 18px; }
   .cta-row .btn { flex: 1 1 auto; justify-content: center; }
   .socials { margin-left: 0; }
-  .telemetry { margin-top: 48px; }
-  .tm-head { padding: 18px 20px 0; }
-  .tm-chart { padding: 14px 12px 16px; }
-  .tm-read { gap: 10px; margin-top: 10px; }
-  .tm-read div { padding: 18px; gap: 14px; }
+  .telemetry { margin-top: 56px; }
+  .tm-chart { padding: 16px 12px 20px; }
   .tm-read .tm-wide dd { font-size: 18px; }
   .logo-strip { justify-content: flex-start; gap: 8px 22px; margin-top: 44px; }
   .logo-strip li { font-size: 18px; }
   .section, .offclock { padding-top: 88px; }
-  .section-head { margin-bottom: 36px; }
   .job > summary {
     grid-template-columns: 70px minmax(0, 1fr) 40px;
     grid-template-areas: "year name toggle" "line line line";
     align-items: start;
-    gap: 8px 14px;
-    padding: 18px 16px 18px 20px;
+    gap: 10px 14px;
+    padding: var(--pad-card) 16px var(--pad-card) 20px;
   }
   .job-year { grid-area: year; padding-top: 1px; font-size: 22px; }
   .job-now .job-year { gap: 8px; }
   .job-now .job-year::after { width: 8px; height: 8px; }
-  .skills li { padding: 16px 0; }
   .job-name { grid-area: name; }
   .job-name strong { font-size: 19px; }
   .job-toggle { grid-area: toggle; }
   .job-line { grid-area: line; font-size: 16px; }
-  .job-body { padding: 0 20px 22px; }
-  .job-story div { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+  .job-body { padding: 4px 20px 28px; }
+  .job-story div { grid-template-columns: minmax(0, 1fr); gap: 4px; }
   .skills, .work-grid, .principles, .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .toolbox { margin-top: 48px; }
   .fold { margin-top: 40px; }
@@ -1147,7 +1165,7 @@ a.work:hover { background: var(--surface-2); }
   .work-grid-shots { gap: 14px; }
   .offclock-grid { border-radius: var(--radius); }
   .contact { padding-bottom: 88px; }
-  .contact-main { padding-bottom: 36px; }
+  .contact-main { padding-bottom: 44px; }
   .footer { padding-bottom: 104px; }
 }
 
@@ -1159,7 +1177,8 @@ a.work:hover { background: var(--surface-2); }
 }
 
 @media print {
-  .nav, .copy-btn, .theme-toggle { display: none; }
+  .nav, .copy-btn, .theme-toggle, .jobs-more { display: none; }
+  .jobs > li[hidden] { display: block; }
   .offclock-grid { background: none; color: #000; box-shadow: none; }
   .work-grid-shots { flex-wrap: wrap; overflow: visible; margin-right: 0; }
 }

@@ -61,6 +61,23 @@
     sections.forEach(function (s) { if (s) spy.observe(s); });
   }
 
+  var jobs = document.querySelector('.jobs');
+  var moreBtn = document.querySelector('.jobs-more');
+  if (jobs && moreBtn) {
+    var earlier = Array.prototype.slice.call(jobs.children, 3);
+    if (earlier.length) {
+      earlier.forEach(function (row) { row.hidden = true; });
+      moreBtn.textContent = 'Show ' + earlier.length + ' earlier job' + (earlier.length === 1 ? '' : 's');
+      moreBtn.hidden = false;
+      moreBtn.addEventListener('click', function () {
+        earlier.forEach(function (row) { row.hidden = false; });
+        moreBtn.hidden = true;
+        var first = earlier[0].querySelector('summary');
+        if (first) first.focus({ preventScroll: true });
+      });
+    }
+  }
+
   var copyBtn = document.querySelector('.copy-btn');
   if (copyBtn) {
     copyBtn.addEventListener('click', function () {
