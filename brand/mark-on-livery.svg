@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="t">
+  <title id="t">Rares Roca</title>
+  <g fill="none" stroke-width="8">
+    <path stroke="#ffffff" d="M12 56V36a24 24 0 0 1 24-24h20"/>
+    <path stroke="#f4ce23" d="M28 56V36a8 8 0 0 1 8-8h20"/>
+  </g>
+</svg>

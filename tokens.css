@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "Science Gothic";
+  src: url("fonts/science-gothic.woff2") format("woff2");
+  font-weight: 400 900;
+  font-stretch: 100% 150%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RR Serif";
+  src: url("fonts/rr-serif.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Spline Sans Mono";
+  src: url("fonts/spline-sans-mono-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --page: #f9fafd;
+  --surface: #f0f2f7;
+  --ink: #16181d;
+  --muted: #4b5468;
+  --line: #d5dae6;
+  --livery: #17397b;
+  --livery-light: #3b66bd;
+  --livery-line: #35549a;
+  --on-livery: #ffffff;
+  --on-livery-soft: #c9d3ea;
+  --number: #f4ce23;
+  --figure: #17397b;
+
+  --font-display: "Science Gothic", "Arial Black", Arial, sans-serif;
+  --font-text: "RR Serif", Georgia, serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, Menlo, monospace;
+
+  --size-h1: clamp(2.2rem, 4.3vw, 3.9rem);
+  --size-h2: clamp(1.75rem, 3.1vw, 2.75rem);
+  --size-h3: 28px;
+  --size-lead: 21px;
+  --size-row: 19px;
+  --size-text: 18px;
+  --size-small: 16px;
+  --size-label: 15px;
+  --leading-text: 1.6;
+  --leading-heading: 1.08;
+
+  --wide-h1: 128%;
+  --wide-h2: 132%;
+  --wide-name: 140%;
+  --wide-strong: 125%;
+  --wide-label: 112%;
+
+  --max: 1240px;
+  --gutter: 32px;
+  --rail: 132px;
+  --rail-gap: 44px;
+  --stripe: 6px;
+  --gap-section: 112px;
+  --gap-head: 56px;
+  --gap-heading: 20px;
+  --gap-lead: 36px;
+  --gap-blocks: 36px;
+  --gap-rows: 28px;
+  --gap-cards: 72px;
+  --gap-lines: 14px;
+  --gap-label: 6px;
+  --pad-card: 26px;
+  --radius: 6px;
+  --radius-sm: 4px;
+  --ring: 3px;
+
+  --t-press: 120ms;
+  --t-ui: 180ms;
+  --t-enter: 280ms;
+  --t-line: 1400ms;
+  --ease-out: cubic-bezier(.2, .7, .2, 1);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --page: #0b1423;
+    --surface: #141d2d;
+    --ink: #eef1f8;
+    --muted: #a9b3c9;
+    --line: #293345;
+    --figure: #f4ce23;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --page: #0b1423;
+  --surface: #141d2d;
+  --ink: #eef1f8;
+  --muted: #a9b3c9;
+  --line: #293345;
+  --figure: #f4ce23;
+  color-scheme: dark;
+}
+
+@media (max-width: 760px) {
+  :root {
+    --size-h1: clamp(1.9rem, 8.3vw, 3rem);
+    --size-h3: 24px;
+    --size-lead: 18px;
+    --size-row: 17px;
+    --size-text: 17px;
+    --wide-h1: 106%;
+    --wide-h2: 112%;
+    --wide-name: 125%;
+    --gutter: 22px;
+    --rail: 0px;
+    --rail-gap: 0px;
+    --gap-section: 68px;
+    --gap-head: 36px;
+    --gap-lead: 28px;
+    --gap-rows: 22px;
+    --gap-cards: 52px;
+    --pad-card: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-press: 0ms;
+    --t-ui: 0ms;
+    --t-enter: 0ms;
+    --t-line: 0ms;
+  }
+}

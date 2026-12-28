@@ -17,6 +17,9 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | `rares-roca-cv.pdf` | The CV behind the "Download CV" buttons |
 | `og-image.png` | The picture LinkedIn, Slack and X show when the link is shared |
 | `favicon.svg`, `apple-touch-icon.png` | Browser tab and phone home-screen icons |
+| `tokens.css` | The names of the new look's colours, sizes and timings. No page loads it yet |
+| `brand/` | The new mark as three drawings: the tab icon, one for paper, one for the navy header. No page uses them yet |
+| `fonts/` | The new look's three typefaces, cut from the Google Fonts files to Latin and Romanian letters, each with its licence. `rr-serif` is a cut copy of Adobe's Source Serif 4 under another name, because its licence reserves the name "Source" for the untouched font. No page loads them yet |
 | `robots.txt`, `sitemap.xml` | Help Google find the page |
 
 ## See it on my machine
