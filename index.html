@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-F9iwwmMLa+450QBGOroepRar2g9uHv35dq1sZEl4cfg='; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Rares Roca — Senior Full-Stack Engineer</title>
   <meta name="description" content="Rares Roca, senior full-stack engineer in Cluj-Napoca, Romania. I build products with Rails, React and PostgreSQL and own them end to end, for teams like Florio, Intercom, Doctolib, Deliveroo and THENX.">
   <meta name="author" content="Rares Roca">
   <link rel="canonical" href="https://raresroca.com/">
-  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#17397b">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://raresroca.com/">
   <meta property="og:title" content="Rares Roca — Senior Full-Stack Engineer">
@@ -23,21 +23,15 @@
   <meta name="twitter:title" content="Rares Roca — Senior Full-Stack Engineer">
   <meta name="twitter:description" content="I build products with Rails, React and PostgreSQL, and I own them end to end.">
   <meta name="twitter:image" content="https://raresroca.com/og-image.png?v=2026-12-09">
-  <link rel="icon" href="favicon.svg?v=2026-12-08" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2026-12-08">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=2026-12-09b">
-  <script>
-    (function () {
-      document.documentElement.classList.add('js');
-      try {
-        var t = localStorage.getItem('theme');
-        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-      } catch (e) {}
-    })();
-  </script>
+  <link rel="icon" href="favicon.ico?v=2026-12-28" sizes="32x32">
+  <link rel="icon" href="favicon.svg?v=2026-12-28" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2026-12-28">
+  <link rel="manifest" href="site.webmanifest?v=2026-12-28">
+  <link rel="preload" href="fonts/science-gothic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/rr-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="tokens.css?v=2026-12-28">
+  <link rel="stylesheet" href="styles.css?v=2026-12-28">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -59,7 +53,7 @@
   </script>
 </head>
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <svg class="sprite" width="0" height="0" aria-hidden="true">
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .3a12 12 0 0 0-3.8 23.38c.6.12.83-.26.83-.57l-.02-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49 1 .1-.78.42-1.3.76-1.6-2.67-.31-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.14-.3-.54-1.52.1-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.64 1.66.24 2.88.12 3.18a4.65 4.65 0 0 1 1.23 3.22c0 4.61-2.8 5.62-5.48 5.92.42.36.81 1.1.81 2.22l-.01 3.29c0 .32.21.7.82.57A12 12 0 0 0 12 .3"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.9 1.15h3.68l-8.04 9.19L24 22.85h-7.4l-5.8-7.59-6.64 7.59H.47l8.6-9.83L0 1.15h7.6l5.24 6.93 6.06-6.93Zm-1.29 19.5h2.04L6.49 3.24H4.3l13.31 17.41Z"/></symbol>
@@ -75,9 +69,10 @@
 
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav">
+  <header class="nav livery">
     <div class="wrap nav-inner">
       <a class="brand" href="#top" aria-label="Rares Roca, back to top">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 56V36a24 24 0 0 1 24-24h20"/><path class="in" d="M28 56V36a8 8 0 0 1 8-8h20"/></svg>
         <span class="brand-name">Rares Roca</span>
       </a>
       <nav class="nav-links" id="nav-links" aria-label="Main">
@@ -97,7 +92,7 @@
   </header>
 
   <main id="main">
-    <section class="hero">
+    <section class="hero livery">
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <div class="intro">
@@ -128,8 +123,8 @@
             <title id="tm-title">Career line from my first paid work in 2015 to today, with THENX, Doctolib, Intercom and Florio marked</title>
             <defs>
               <linearGradient id="tm-fill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0" stop-color="var(--accent)" stop-opacity=".28"/>
-                <stop offset="1" stop-color="var(--accent)" stop-opacity="0"/>
+                <stop class="tm-stop-top" offset="0"/>
+                <stop class="tm-stop-end" offset="1"/>
               </linearGradient>
             </defs>
             <g class="tm-grid">
@@ -429,6 +424,7 @@
             <ul class="stack"><li>Next.js</li><li>Rails</li><li>Sidekiq</li><li>OpenAI</li></ul>
             <span class="work-link">getassista.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
+          <button class="btn btn-ghost work-more" type="button" hidden>Show more products</button>
           <a class="work work-own work-gh" href="https://github.com/raresroca05" target="_blank" rel="noopener">
             <div class="work-top"><span class="state">Open source</span><span class="years">Code</span></div>
             <h3>More on GitHub</h3>
@@ -496,7 +492,7 @@
 
     <section class="offclock" aria-labelledby="offclock-title">
       <div class="wrap offclock-grid">
-        <div>
+        <div class="offclock-copy">
           <p class="kicker kicker-light">Off the clock</p>
           <h2 id="offclock-title">Cars, tuning, and the odd <em>sideways</em> lap.</h2>
           <p>I'm deeply into cars: tuning them, changing them and driving them. So much that I opened my own tuning workshop, <a class="inline-link" href="https://rxr-performance.ro" target="_blank" rel="noopener">RXR Performance</a>, in Cluj-Napoca. Track days and some part-time drifting keep my focus sharp, and they taught me the same thing good engineering does.</p>
@@ -508,7 +504,7 @@
       </div>
     </section>
 
-    <section class="section contact" id="contact">
+    <section class="section contact livery" id="contact">
       <div class="wrap">
         <header class="section-head">
           <p class="kicker">Contact</p>
@@ -563,7 +559,7 @@
     </section>
   </main>
 
-  <footer class="footer">
+  <footer class="footer livery">
     <div class="wrap footer-inner">
       <span>© <span id="year">2026</span> Rares Roca</span>
       <span>Made in Cluj-Napoca</span>
@@ -571,6 +567,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=2026-12-09b" defer></script>
+  <script src="main.js?v=2026-12-28" defer></script>
 </body>
 </html>

@@ -3,7 +3,6 @@
   var nav = document.querySelector('.nav');
   var links = document.getElementById('nav-links');
   var themeBtn = document.querySelector('.theme-toggle');
-  var themeMeta = document.querySelectorAll('meta[name="theme-color"]');
 
   function currentTheme() {
     var set = root.getAttribute('data-theme');
@@ -11,18 +10,11 @@
     return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
   }
 
-  function paintMeta() {
-    var color = currentTheme() === 'dark' ? '#121212' : '#ffffff';
-    themeMeta.forEach(function (m) { m.setAttribute('content', color); });
-  }
-
   themeBtn.addEventListener('click', function () {
     var next = currentTheme() === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
     try { localStorage.setItem('theme', next); } catch (e) {}
-    paintMeta();
   });
-  if (root.getAttribute('data-theme')) paintMeta();
 
   function onScroll() {
     nav.classList.toggle('scrolled', window.scrollY > 8);
@@ -61,22 +53,22 @@
     sections.forEach(function (s) { if (s) spy.observe(s); });
   }
 
-  var jobs = document.querySelector('.jobs');
-  var moreBtn = document.querySelector('.jobs-more');
-  if (jobs && moreBtn) {
-    var earlier = Array.prototype.slice.call(jobs.children, 3);
-    if (earlier.length) {
-      earlier.forEach(function (row) { row.hidden = true; });
-      moreBtn.textContent = 'Show ' + earlier.length + ' earlier job' + (earlier.length === 1 ? '' : 's');
-      moreBtn.hidden = false;
-      moreBtn.addEventListener('click', function () {
-        earlier.forEach(function (row) { row.hidden = false; });
-        moreBtn.hidden = true;
-        var first = earlier[0].querySelector('summary');
-        if (first) first.focus({ preventScroll: true });
-      });
-    }
+  function fold(rows, button, one, many) {
+    rows = Array.prototype.slice.call(rows, 3);
+    if (!button || !rows.length) return;
+    rows.forEach(function (row) { row.hidden = true; });
+    button.textContent = 'Show ' + rows.length + ' ' + (rows.length === 1 ? one : many);
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      rows.forEach(function (row) { row.hidden = false; });
+      button.hidden = true;
+      var first = rows[0].matches('a') ? rows[0] : rows[0].querySelector('summary');
+      if (first) first.focus({ preventScroll: true });
+    });
   }
+
+  fold(document.querySelectorAll('.jobs > li'), document.querySelector('.jobs-more'), 'earlier job', 'earlier jobs');
+  fold(document.querySelectorAll('.work-grid-shots > .work:not(.work-gh)'), document.querySelector('.work-more'), 'more product', 'more products');
 
   var copyBtn = document.querySelector('.copy-btn');
   if (copyBtn) {

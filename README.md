@@ -8,18 +8,20 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | File | What it is |
 |---|---|
 | `index.html` | The whole site, one page |
-| `styles.css` | The look, light and dark |
-| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself |
+| `tokens.css` | The names of the look's colours, sizes, gaps and timings, light and dark, and the three typefaces. Both pages load it before `styles.css` |
+| `styles.css` | The look, built only from the names in `tokens.css` |
+| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products |
 | `shots/` | Pictures of my own products, shown on their portfolio cards |
 | `404.html` | The "page not found" page GitHub Pages shows |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `rares-roca-cv.pdf` | The CV behind the "Download CV" buttons |
 | `og-image.png` | The picture LinkedIn, Slack and X show when the link is shared |
-| `favicon.svg`, `apple-touch-icon.png` | Browser tab and phone home-screen icons |
-| `tokens.css` | The names of the new look's colours, sizes and timings. No page loads it yet |
-| `brand/` | The new mark as three drawings: the tab icon, one for paper, one for the navy header. No page uses them yet |
-| `fonts/` | The new look's three typefaces, cut from the Google Fonts files to Latin and Romanian letters, each with its licence. `rr-serif` is a cut copy of Adobe's Source Serif 4 under another name, because its licence reserves the name "Source" for the untouched font. No page loads them yet |
+| `favicon.svg`, `favicon.ico` | The tab icon: the mark on a navy tile, as a drawing and as a picture for older browsers |
+| `apple-touch-icon.png` | The phone home-screen icon |
+| `site.webmanifest`, `icon-192.png`, `icon-512.png` | The name, colours and icons a phone uses when the site is added to its home screen |
+| `brand/` | The mark as two drawings for use outside the site: one for paper, one for a navy background. The header draws the same mark itself |
+| `fonts/` | The three typefaces, served from the site, cut from the Google Fonts files to Latin and Romanian letters, each with its licence. `rr-serif` is a cut copy of Adobe's Source Serif 4 under another name, because its licence reserves the name "Source" for the untouched font |
 | `robots.txt`, `sitemap.xml` | Help Google find the page |
 
 ## See it on my machine
@@ -64,11 +66,18 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 
 - Text: edit `index.html`.
 - A new CV: replace `rares-roca-cv.pdf` with a file of the same name.
-- Colours: the variables at the top of `styles.css`. Each own product's picture sits on a colour
-  tile: give its card one of the `tile-` classes from `styles.css` (green, coral, blue, carbon,
-  amber, lilac).
-- Share picture and phone icon: drawn from `og-image.html` and `apple-touch-icon.html` in the
-  `cv/share` folder next to this repo, with headless Chrome. The tab icon is `favicon.svg` itself.
-- After a change to `styles.css`, `main.js`, the share picture or an icon: set the `?v=` on its
-  links in `index.html` and `404.html` to that day's date (add a letter for a second change the
-  same day), so browsers and link previews fetch the new file instead of a saved copy.
+- Colours, sizes, gaps: the names at the top of `tokens.css`, never a value written into
+  `styles.css`. Every own product's picture sits on the same neutral plate; the `tile-` classes
+  on the cards no longer change anything.
+- Share picture: drawn from `og-image.html` in the `cv/share` folder next to this repo, with
+  headless Chrome. It still shows the old look.
+- Icons: `favicon.svg` is the drawing. `favicon.ico`, `apple-touch-icon.png` and the two
+  `icon-` pictures are the same mark drawn dot by dot by a small script kept outside git.
+- An outside script, font or picture: both pages carry a list of allowed addresses (the
+  `Content-Security-Policy` line near the top) that lets the browser load files from this site
+  only. Add the new address there on both pages, or the browser will refuse it. The short script
+  in the page head is allowed by its fingerprint in that line; change the script and the
+  fingerprint must be worked out again, the same on both pages.
+- After a change to `tokens.css`, `styles.css`, `main.js`, the share picture or an icon: set the
+  `?v=` on its links in `index.html` and `404.html` to that day's date (add a letter for a second
+  change the same day), so browsers and link previews fetch the new file instead of a saved copy.

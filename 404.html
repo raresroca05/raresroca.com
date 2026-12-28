@@ -3,23 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-F9iwwmMLa+450QBGOroepRar2g9uHv35dq1sZEl4cfg='; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Page not found — Rares Roca</title>
   <meta name="robots" content="noindex">
-  <link rel="icon" href="/favicon.svg?v=2026-12-08" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css?v=2026-12-09b">
-  <script>
-    try {
-      var t = localStorage.getItem('theme');
-      if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
-    } catch (e) {}
-  </script>
+  <meta name="theme-color" content="#17397b">
+  <link rel="icon" href="/favicon.ico?v=2026-12-28" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=2026-12-28" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2026-12-28">
+  <link rel="preload" href="/fonts/science-gothic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/rr-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/tokens.css?v=2026-12-28">
+  <link rel="stylesheet" href="/styles.css?v=2026-12-28">
+  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
 </head>
 <body>
-  <main class="lost">
-    <div>
+  <header class="nav livery">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/" aria-label="Rares Roca, to the homepage">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M12 56V36a24 24 0 0 1 24-24h20"/><path class="in" d="M28 56V36a8 8 0 0 1 8-8h20"/></svg>
+        <span class="brand-name">Rares Roca</span>
+      </a>
+    </div>
+  </header>
+  <main class="lost livery">
+    <div class="wrap">
       <p class="kicker">404 · off the racing line</p>
       <h1>This page took a <em>wrong turn</em>.</h1>
       <p>The page you're looking for isn't here. Let's get you back on track.</p>
