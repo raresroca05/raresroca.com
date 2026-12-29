@@ -53,11 +53,12 @@
     sections.forEach(function (s) { if (s) spy.observe(s); });
   }
 
-  function fold(rows, button, one, many) {
+  function fold(rows, button) {
     rows = Array.prototype.slice.call(rows, 3);
     if (!button || !rows.length) return;
     rows.forEach(function (row) { row.hidden = true; });
-    button.textContent = 'Show ' + rows.length + ' ' + (rows.length === 1 ? one : many);
+    var words = button.getAttribute(rows.length === 1 ? 'data-one' : 'data-many');
+    if (words) button.textContent = words.replace('{n}', rows.length);
     button.hidden = false;
     button.addEventListener('click', function () {
       rows.forEach(function (row) { row.hidden = false; });
@@ -67,8 +68,8 @@
     });
   }
 
-  fold(document.querySelectorAll('.jobs > li'), document.querySelector('.jobs-more'), 'earlier job', 'earlier jobs');
-  fold(document.querySelectorAll('.work-grid-shots > .work:not(.work-gh)'), document.querySelector('.work-more'), 'more product', 'more products');
+  fold(document.querySelectorAll('.jobs > li'), document.querySelector('.jobs-more'));
+  fold(document.querySelectorAll('.work-grid-shots > .work:not(.work-gh)'), document.querySelector('.work-more'));
 
   function showJob(scroll) {
     var job = document.getElementById(location.hash.slice(1));
@@ -87,15 +88,16 @@
 
   var copyBtn = document.querySelector('.copy-btn');
   if (copyBtn) {
+    var label = copyBtn.querySelector('span');
+    var idle = label.textContent;
     copyBtn.addEventListener('click', function () {
       var text = copyBtn.getAttribute('data-copy');
-      var label = copyBtn.querySelector('span');
       function done() {
         copyBtn.classList.add('copied');
-        label.textContent = 'Copied';
+        label.textContent = copyBtn.getAttribute('data-done');
         setTimeout(function () {
           copyBtn.classList.remove('copied');
-          label.textContent = 'Copy email';
+          label.textContent = idle;
         }, 2000);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {

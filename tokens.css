@@ -130,6 +130,12 @@
   }
 }
 
+@media (max-width: 359px) {
+  :root {
+    --size-h2: 7.4vw;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   :root {
     --t-press: 0ms;

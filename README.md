@@ -7,12 +7,13 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site, one page |
-| `tokens.css` | The names of the look's colours, sizes, gaps and timings, light and dark, and the three typefaces. Both pages load it before `styles.css` |
+| `index.html` | The whole site in English, one page |
+| `ro/index.html` | The same page in Romanian, at raresroca.com/ro/. Same elements, links and pictures as `index.html`; only the words differ |
+| `tokens.css` | The names of the look's colours, sizes, gaps and timings, light and dark, and the three typefaces. Every page loads it before `styles.css` |
 | `styles.css` | The look, built only from the names in `tokens.css` |
-| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products, opening the job row a link points at |
+| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products, opening the job row a link points at. The words on its buttons are written in the page, so each language brings its own |
 | `shots/` | Pictures of my own products, shown on their portfolio cards |
-| `404.html` | The "page not found" page GitHub Pages shows |
+| `404.html` | The "page not found" page GitHub Pages shows, in both languages |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `rares-roca-cv.pdf` | The CV behind the "Download CV" buttons |
@@ -22,7 +23,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | `site.webmanifest`, `icon-192.png`, `icon-512.png` | The name, colours and icons a phone uses when the site is added to its home screen |
 | `brand/` | The mark as two drawings for use outside the site: one for paper, one for a navy background. The header draws the same mark itself |
 | `fonts/` | The three typefaces, served from the site, cut from the Google Fonts files to Latin and Romanian letters, each with its licence. `rr-serif` is a cut copy of Adobe's Source Serif 4 under another name, because its licence reserves the name "Source" for the untouched font |
-| `robots.txt`, `sitemap.xml` | Help Google find the page |
+| `robots.txt`, `sitemap.xml` | Help Google find both pages |
 
 ## See it on my machine
 
@@ -64,7 +65,12 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 
 ## Change something
 
-- Text: edit `index.html`.
+- Text: edit `index.html` and the same place in `ro/index.html`. The two pages keep the same
+  elements, links and pictures and differ only in words. Each names the other near its top (the
+  `hreflang` lines) and in the RO / EN switch in the header.
+- Romanian: the formal "dumneavoastră", never "tu"; ș and ț with a comma below, because the
+  typefaces have no cedilla letters; a short word after a hyphen ("s-au", "site-uri") carries
+  `&#8288;` right after the hyphen, so it never drops to the next line alone.
 - A new CV: `rares-roca-cv.pdf` is an exact copy of the PDF printed from `cv.html` in the `cv`
   folder next to this repo. Print it there and copy it over under the same name.
 - A new job: a row at the top of the career list, and a dot on the career line above it, under
@@ -81,11 +87,12 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
   headless Chrome. It repeats the first screen: the mark, the headline, the THENX number, my photo.
 - Icons: `favicon.svg` is the drawing. `favicon.ico`, `apple-touch-icon.png` and the two
   `icon-` pictures are the same mark drawn dot by dot by a small script kept outside git.
-- An outside script, font or picture: both pages carry a list of allowed addresses (the
+- An outside script, font or picture: every page carries a list of allowed addresses (the
   `Content-Security-Policy` line near the top) that lets the browser load files from this site
-  only. Add the new address there on both pages, or the browser will refuse it. The short script
+  only. Add the new address there on every page, or the browser will refuse it. The short script
   in the page head is allowed by its fingerprint in that line; change the script and the
-  fingerprint must be worked out again, the same on both pages.
+  fingerprint must be worked out again, the same on every page.
 - After a change to `tokens.css`, `styles.css`, `main.js`, the share picture or an icon: set the
-  `?v=` on its links in `index.html` and `404.html` to that day's date (add a letter for a second
-  change the same day), so browsers and link previews fetch the new file instead of a saved copy.
+  `?v=` on its links in `index.html`, `ro/index.html` and `404.html` to that day's date (add a
+  letter for a second change the same day), so browsers and link previews fetch the new file
+  instead of a saved copy.

@@ -8,8 +8,13 @@
   <meta name="description" content="Rares Roca builds websites, online shops, custom apps and automation for businesses, and looks after them long after launch. 8+ years, based in Cluj-Napoca, Romania.">
   <meta name="author" content="Rares Roca">
   <link rel="canonical" href="https://raresroca.com/">
+  <link rel="alternate" hreflang="en" href="https://raresroca.com/">
+  <link rel="alternate" hreflang="ro" href="https://raresroca.com/ro/">
+  <link rel="alternate" hreflang="x-default" href="https://raresroca.com/">
   <meta name="theme-color" content="#17397b">
   <meta property="og:type" content="profile">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ro_RO">
   <meta property="og:url" content="https://raresroca.com/">
   <meta property="og:title" content="Rares Roca — Websites, apps and automation for businesses">
   <meta property="og:description" content="I put your business online, take the repeated work off your team's hands, and stay responsible for what I build. 8+ years, from first online shops to platforms millions use.">
@@ -29,8 +34,8 @@
   <link rel="manifest" href="site.webmanifest?v=2026-12-28">
   <link rel="preload" href="fonts/science-gothic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/rr-serif.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="tokens.css?v=2026-12-28">
-  <link rel="stylesheet" href="styles.css?v=2026-12-29">
+  <link rel="stylesheet" href="tokens.css?v=2026-12-29">
+  <link rel="stylesheet" href="styles.css?v=2026-12-29b">
   <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
   <script type="application/ld+json">
   {
@@ -85,6 +90,10 @@
       </nav>
       <div class="nav-tools">
         <a class="btn btn-primary btn-sm nav-cta" href="mailto:rares.roca05@gmail.com">Ask for a quote</a>
+        <div class="lang" role="group" aria-label="Language">
+          <a href="ro/" hreflang="ro" lang="ro" aria-label="Română">RO</a>
+          <span aria-current="true">EN</span>
+        </div>
         <button class="icon-btn theme-toggle" type="button" aria-label="Switch light or dark theme">
           <svg class="i i-sun"><use href="#i-sun"/></svg>
           <svg class="i i-moon"><use href="#i-moon"/></svg>
@@ -237,7 +246,7 @@
             <ul class="stack"><li>Next.js</li><li>Rails</li><li>Sidekiq</li><li>OpenAI</li></ul>
             <span class="work-link">getassista.com<svg class="i"><use href="#i-arrow"/></svg></span>
           </a>
-          <button class="btn btn-ghost work-more" type="button" hidden>Show more products</button>
+          <button class="btn btn-ghost work-more" type="button" data-one="Show 1 more product" data-many="Show {n} more products" hidden>Show more products</button>
           <a class="work work-own work-gh" href="https://github.com/raresroca05" target="_blank" rel="noopener">
             <div class="work-top"><span class="state">Open source</span><span class="years">Code</span></div>
             <h3>More on GitHub</h3>
@@ -521,7 +530,7 @@
             </details>
           </li>
         </ol>
-        <button class="btn btn-ghost jobs-more" type="button" hidden>Show earlier jobs</button>
+        <button class="btn btn-ghost jobs-more" type="button" data-one="Show 1 earlier job" data-many="Show {n} earlier jobs" hidden>Show earlier jobs</button>
 
         <details class="fold">
           <summary><span class="how-title">For engineers</span><span class="fold-hint">What I do in the code, and my toolbox</span><span class="job-toggle" aria-hidden="true"></span></summary>
@@ -589,7 +598,7 @@
         <div class="contact-main">
           <a class="email-big" href="mailto:rares.roca05@gmail.com">rares.roca05@gmail.com</a>
           <div class="cta-row">
-            <button class="btn btn-ghost copy-btn" type="button" data-copy="rares.roca05@gmail.com"><svg class="i"><use href="#i-copy"/></svg><span>Copy email</span></button>
+            <button class="btn btn-ghost copy-btn" type="button" data-copy="rares.roca05@gmail.com" data-done="Copied"><svg class="i"><use href="#i-copy"/></svg><span>Copy email</span></button>
             <a class="btn btn-ghost" href="https://wa.me/40744787446" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp</a>
           </div>
         </div>
@@ -644,6 +653,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=2026-12-29" defer></script>
+  <script src="main.js?v=2026-12-29b" defer></script>
 </body>
 </html>
