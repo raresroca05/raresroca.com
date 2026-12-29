@@ -1,6 +1,6 @@
 # raresroca.com
 
-My personal site: my story, what I do, my portfolio and how to reach me.
+My site: what I build for businesses, the products that prove it, my experience and how to reach me.
 Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 
 ## Files
@@ -67,8 +67,8 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 - Text: edit `index.html`.
 - A new CV: `rares-roca-cv.pdf` is an exact copy of the PDF printed from `cv.html` in the `cv`
   folder next to this repo. Print it there and copy it over under the same name.
-- A new job: a row at the top of the career list, and a dot on the career line in the first
-  screen. The line runs from June 2015 at 0% to its last dot, "now", at 100%, which today stands
+- A new job: a row at the top of the career list, and a dot on the career line above it, under
+  "Experience". The line runs from June 2015 at 0% to its last dot, "now", at 100%, which today stands
   for January 2027: 139 months. A dot sits at the months from June 2015 to the job's first month,
   divided by 139, as a percentage; its year and name carry the same number. When "now" moves to
   a later month, 139 grows and every dot moves with it. Height means nothing, so the line is flat.

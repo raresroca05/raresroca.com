@@ -37,10 +37,10 @@
     }
   }
 
-  var sections = ['career', 'portfolio', 'work', 'contact'].map(function (id) {
-    return document.getElementById(id);
+  var navAnchors = Array.prototype.slice.call(links.querySelectorAll('a'));
+  var sections = navAnchors.map(function (a) {
+    return document.getElementById(a.getAttribute('href').slice(1));
   });
-  var navAnchors = links.querySelectorAll('a');
   if ('IntersectionObserver' in window) {
     var spy = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
