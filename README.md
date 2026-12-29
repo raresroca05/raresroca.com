@@ -12,7 +12,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | `tokens.css` | The names of the look's colours, sizes, gaps and timings, light and dark, and the three typefaces. Every page loads it before `styles.css` |
 | `styles.css` | The look, built only from the names in `tokens.css` |
 | `main.js` | Theme switch, remembering the language picked in the RO / EN switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products, opening the job row a link points at. The words on its buttons are written in the page, so each language brings its own |
-| `shots/` | Pictures of my own products, shown on their portfolio cards |
+| `shots/` | Pictures of my own products and of the shops I work on, shown on their portfolio cards |
 | `404.html` | The "page not found" page GitHub Pages shows, in both languages |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
