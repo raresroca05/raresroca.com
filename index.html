@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-F9iwwmMLa+450QBGOroepRar2g9uHv35dq1sZEl4cfg='; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-hxel0kXh2BT8FNDElE/za7LnhkQXNOfBiHqM993pBCU='; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Rares Roca — Websites, apps and automation for businesses</title>
   <meta name="description" content="Rares Roca builds websites, online shops, custom apps and automation for businesses, and looks after them long after launch. 8+ years, based in Cluj-Napoca, Romania.">
   <meta name="author" content="Rares Roca">
@@ -36,7 +36,7 @@
   <link rel="preload" href="fonts/rr-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="tokens.css?v=2026-12-29">
   <link rel="stylesheet" href="styles.css?v=2026-12-29b">
-  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}})();</script>
+  <script>(function(){var d=document.documentElement,n=navigator,t,l,r;d.classList.add('js');try{t=localStorage.getItem('theme');l=localStorage.getItem('lang')}catch(e){}if(t==='light'||t==='dark')d.setAttribute('data-theme',t);r=document.querySelector('link[hreflang="ro"]');if(r&&d.lang==='en'&&document.referrer.indexOf(location.origin+'/')!==0&&(l==='ro'||l!=='en'&&/^ro\b/i.test(n.languages&&n.languages[0]||n.language||''))){d.hidden=true;location.replace(r.href.replace(/^[a-z]+:\/\/[^\/]+/,'')+location.search+location.hash)}})();</script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -653,6 +653,6 @@
     </div>
   </footer>
 
-  <script src="main.js?v=2026-12-29b" defer></script>
+  <script src="main.js?v=2026-12-29c" defer></script>
 </body>
 </html>

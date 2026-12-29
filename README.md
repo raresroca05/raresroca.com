@@ -11,7 +11,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | `ro/index.html` | The same page in Romanian, at raresroca.com/ro/. Same elements, links and pictures as `index.html`; only the words differ |
 | `tokens.css` | The names of the look's colours, sizes, gaps and timings, light and dark, and the three typefaces. Every page loads it before `styles.css` |
 | `styles.css` | The look, built only from the names in `tokens.css` |
-| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products, opening the job row a link points at. The words on its buttons are written in the page, so each language brings its own |
+| `main.js` | Theme switch, remembering the language picked in the RO / EN switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products, opening the job row a link points at. The words on its buttons are written in the page, so each language brings its own |
 | `shots/` | Pictures of my own products, shown on their portfolio cards |
 | `404.html` | The "page not found" page GitHub Pages shows, in both languages |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
@@ -71,6 +71,11 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 - Romanian: the formal "dumneavoastră", never "tu"; ș and ț with a comma below, because the
   typefaces have no cedilla letters; a short word after a hyphen ("s-au", "site-uri") carries
   `&#8288;` right after the hyphen, so it never drops to the next line alone.
+- Which language a visitor gets: the short script in the head of every page sends a visitor
+  from `/` to `/ro/` when their device is set to Romanian, or when they picked RO in the switch
+  before. It never sends on someone who picked EN, someone who came from another page of this
+  site, or someone already on `/ro/` or on the not-found page. The pick is kept in the browser,
+  next to the light or dark theme.
 - A new CV: `rares-roca-cv.pdf` is an exact copy of the PDF printed from `cv.html` in the `cv`
   folder next to this repo. Print it there and copy it over under the same name.
 - A new job: a row at the top of the career list, and a dot on the career line above it, under

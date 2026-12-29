@@ -16,6 +16,13 @@
     try { localStorage.setItem('theme', next); } catch (e) {}
   });
 
+  var otherLanguage = document.querySelector('.lang a');
+  if (otherLanguage) {
+    otherLanguage.addEventListener('click', function () {
+      try { localStorage.setItem('lang', otherLanguage.getAttribute('hreflang')); } catch (e) {}
+    });
+  }
+
   function onScroll() {
     nav.classList.toggle('scrolled', window.scrollY > 8);
   }
