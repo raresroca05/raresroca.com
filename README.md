@@ -17,7 +17,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `rares-roca-cv.pdf` | The CV behind the "Download CV" buttons |
-| `og-image.png` | The picture LinkedIn, Slack and X show when the link is shared |
+| `og-image.png`, `og-image-ro.png` | The picture LinkedIn, WhatsApp, Slack and X show when the link is shared: one with English words for `/`, one with Romanian words for `/ro/` |
 | `favicon.svg`, `favicon.ico` | The tab icon: the mark on a navy tile, as a drawing and as a picture for older browsers |
 | `apple-touch-icon.png` | The phone home-screen icon |
 | `site.webmanifest`, `icon-192.png`, `icon-512.png` | The name, colours and icons a phone uses when the site is added to its home screen |
@@ -88,8 +88,10 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
   on the cards no longer change anything. The CV, the cover letter, the share picture and the
   LinkedIn banner in the `cv` folder load this `tokens.css` too, for their colours: after a colour
   change, print and draw them again, and never rename a colour without changing it there as well.
-- Share picture: drawn from `og-image.html` in the `cv/share` folder next to this repo, with
-  headless Chrome. It repeats the first screen: the mark, the headline, the THENX number, my photo.
+- Share pictures: one for each language, drawn from `og-image.html` and `og-image-ro.html` in the
+  `cv/share` folder next to this repo, with headless Chrome. Both take their look from
+  `og-image.css` in that folder. Each repeats the first screen: the mark, the headline, the four
+  services. There is no photo of me on the site or in these pictures.
 - Icons: `favicon.svg` is the drawing. `favicon.ico`, `apple-touch-icon.png` and the two
   `icon-` pictures are the same mark drawn dot by dot by a small script kept outside git.
 - An outside script, font or picture: every page carries a list of allowed addresses (the
