@@ -22,7 +22,7 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  var chart = document.querySelector('.telemetry');
+  var chart = document.querySelector('.career-line');
   if (chart) {
     if ('IntersectionObserver' in window) {
       var chartIo = new IntersectionObserver(function (entries) {
@@ -69,6 +69,21 @@
 
   fold(document.querySelectorAll('.jobs > li'), document.querySelector('.jobs-more'), 'earlier job', 'earlier jobs');
   fold(document.querySelectorAll('.work-grid-shots > .work:not(.work-gh)'), document.querySelector('.work-more'), 'more product', 'more products');
+
+  function showJob(scroll) {
+    var job = document.getElementById(location.hash.slice(1));
+    if (!job || !job.matches('details.job')) return;
+    var more = document.querySelector('.jobs-more');
+    if (more && job.closest('li[hidden]')) more.click();
+    job.open = true;
+    job.querySelector('summary').focus({ preventScroll: true });
+    if (scroll) job.scrollIntoView();
+  }
+
+  ['hashchange', 'load'].forEach(function (name) {
+    window.addEventListener(name, function () { showJob(true); });
+  });
+  showJob(false);
 
   var copyBtn = document.querySelector('.copy-btn');
   if (copyBtn) {

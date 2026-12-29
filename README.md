@@ -10,7 +10,7 @@ Plain HTML, CSS and a little JavaScript. No build step. Hosted on GitHub Pages.
 | `index.html` | The whole site, one page |
 | `tokens.css` | The names of the look's colours, sizes, gaps and timings, light and dark, and the three typefaces. Both pages load it before `styles.css` |
 | `styles.css` | The look, built only from the names in `tokens.css` |
-| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products |
+| `main.js` | Theme switch, menu highlight, copy email, the career line drawing itself, "show more" for jobs and products, opening the job row a link points at |
 | `shots/` | Pictures of my own products, shown on their portfolio cards |
 | `404.html` | The "page not found" page GitHub Pages shows |
 | `CNAME` | Tells GitHub Pages the site lives at raresroca.com |
@@ -65,12 +65,20 @@ Pages → Add a domain → `raresroca.com`, then add the TXT record it shows.
 ## Change something
 
 - Text: edit `index.html`.
-- A new CV: replace `rares-roca-cv.pdf` with a file of the same name.
+- A new CV: `rares-roca-cv.pdf` is an exact copy of the PDF printed from `cv.html` in the `cv`
+  folder next to this repo. Print it there and copy it over under the same name.
+- A new job: a row at the top of the career list, and a dot on the career line in the first
+  screen. The line runs from June 2015 at 0% to its last dot, "now", at 100%, which today stands
+  for January 2027: 139 months. A dot sits at the months from June 2015 to the job's first month,
+  divided by 139, as a percentage; its year and name carry the same number. When "now" moves to
+  a later month, 139 grows and every dot moves with it. Height means nothing, so the line is flat.
 - Colours, sizes, gaps: the names at the top of `tokens.css`, never a value written into
   `styles.css`. Every own product's picture sits on the same neutral plate; the `tile-` classes
-  on the cards no longer change anything.
+  on the cards no longer change anything. The CV, the cover letter, the share picture and the
+  LinkedIn banner in the `cv` folder load this `tokens.css` too, for their colours: after a colour
+  change, print and draw them again, and never rename a colour without changing it there as well.
 - Share picture: drawn from `og-image.html` in the `cv/share` folder next to this repo, with
-  headless Chrome. It still shows the old look.
+  headless Chrome. It repeats the first screen: the mark, the headline, the THENX number, my photo.
 - Icons: `favicon.svg` is the drawing. `favicon.ico`, `apple-touch-icon.png` and the two
   `icon-` pictures are the same mark drawn dot by dot by a small script kept outside git.
 - An outside script, font or picture: both pages carry a list of allowed addresses (the
